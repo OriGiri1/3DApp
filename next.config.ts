@@ -2,9 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  cacheComponents: true,
+  // No cacheComponents/partialPrefetching: unused by this one-page app, and they hang page renders on Cloudflare Workers.
   serverExternalPackages: ["msedge-tts"], // its websocket client (isomorphic-ws → ws) breaks when bundled
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {

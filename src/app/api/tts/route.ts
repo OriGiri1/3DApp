@@ -5,7 +5,6 @@ import knowledge from "../../../../data/knowledge.json";
 import topics from "../../../../data/topics.json";
 import { codeSwitch, xmlEscape } from "@/lib/ssml";
 
-// No `export const runtime = "nodejs"`: cacheComponents forbids the runtime segment config, and Node.js is already the default.
 const VOICES = ["vi-VN-HoaiMyNeural", "vi-VN-NamMinhNeural", "en-US-AriaNeural", "en-US-GuyNeural"] as const;
 type Voice = (typeof VOICES)[number];
 /** Same-language partner tried on the last attempt: Edge sometimes refuses one vi voice for minutes while the other works. */

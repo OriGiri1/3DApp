@@ -222,4 +222,5 @@ export function HeartModel() {
   );
 }
 
-useGLTF.preload(MODEL_URL);
+// Browser only: on the server the preload starts drei's Draco Wasm decoder, which Cloudflare Workers refuse to compile.
+if (typeof window !== "undefined") useGLTF.preload(MODEL_URL);

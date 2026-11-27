@@ -1,4 +1,4 @@
-# dependencies
+﻿# dependencies
 /node_modules
 /.pnp
 .pnp.*
@@ -9,13 +9,16 @@
 !.yarn/versions
 
 # build output
-/.next/
+.next/
 /out/
 /build
 /coverage
 *.tsbuildinfo
 next-env.d.ts
 .vercel
+.open-next/
+.wrangler/
+.dev.vars*
 
 # secrets (API keys live in .env.local)
 .env*

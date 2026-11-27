@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "heart-explorer",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  // nodejs_compat is required by OpenNext; global_fetch_strictly_public lets the API routes call Groq/OpenRouter/Azure.
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "heart-explorer" }],
+  "observability": { "enabled": true }
+  // Secrets (GROQ_API_KEY, OPENROUTER_API_KEY, AZURE_SPEECH_KEY, AZURE_SPEECH_REGION) are set in the Cloudflare
+  // dashboard or with `npx wrangler secret put <NAME>`; never put them in this file.
+}
