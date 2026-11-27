@@ -48,3 +48,6 @@ AGENTS.md
 Thumbs.db
 .vscode/
 .idea/
+
+# local screenshots
+/snapshot/
