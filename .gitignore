@@ -1,5 +1,3 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
 /node_modules
 /.pnp
@@ -10,32 +8,40 @@
 !.yarn/releases
 !.yarn/versions
 
-# testing
-/coverage
-
-# next.js
+# build output
 /.next/
 /out/
-
-# production
 /build
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+.vercel
 
-# misc
-.DS_Store
+# secrets (API keys live in .env.local)
+.env*
 *.pem
 
-# debug
+# logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# tools: browser test logs/screenshots, AI agent files
+/.playwright-mcp/
+/.claude/
+CLAUDE.md
+AGENTS.md
 
-# vercel
-.vercel
+# research notes and Blender source (kept locally only)
+/research_notes/
+/reports/
+*.blend
+*.blend1
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
