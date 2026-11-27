@@ -1,0 +1,31 @@
+- generic [active] [ref=f1e1]:
+  - main [ref=f1e2]:
+    - generic:
+      - generic:
+        - heading "Khám phá tim người 3D" [level=1]
+        - paragraph: Nhấp vào cảnh để bắt đầu điều khiển góc nhìn
+    - complementary [ref=f1e7]:
+      - generic [ref=f1e8]:
+        - paragraph [ref=f1e9]: Bảng Khám Phá Giải Phẫu
+        - heading "Hãy ngắm vào một bộ phận" [level=2] [ref=f1e10]
+      - paragraph [ref=f1e11]: Đưa tâm ngắm vào tim để xem tên, chức năng và các bộ phận liên quan. Bạn cũng có thể đặt câu hỏi bằng tiếng Việt ở thanh bên dưới.
+    - generic [ref=f1e12]:
+      - generic [ref=f1e13]:
+        - generic [ref=f1e14]:
+          - generic [ref=f1e15]: Tách lớp
+          - generic [ref=f1e20]: 0%
+        - slider "Mức tách lớp" [ref=f1e21]: "0"
+      - generic [ref=f1e22]:
+        - button "X-Ray" [ref=f1e23]
+        - button "Ghép lại" [ref=f1e31]
+      - paragraph [ref=f1e35]:
+        - generic [ref=f1e36]: Phóng to
+        - generic [ref=f1e40]: 1.0x
+    - generic [ref=f1e41]:
+      - button "Giữ để nói" [ref=f1e42]
+      - textbox "Câu hỏi" [ref=f1e49]:
+        - /placeholder: Hỏi bằng tiếng Việt, ví dụ "Bộ phận này có chức năng gì?"
+      - button "Gửi" [disabled] [ref=f1e50]
+    - paragraph: "Click: Khóa chuột | WASD: Di chuyển | Space: Nhảy | Cuộn chuột: Phóng to/thu nhỏ | V: Hỏi bằng giọng nói | Tab: Kỹ thuật"
+  - button "Open Next.js Dev Tools" [ref=f1e59] [cursor=pointer]
+  - alert [ref=f1e63]

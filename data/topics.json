@@ -1,0 +1,388 @@
+[
+  {
+    "id": "heart_chambers",
+    "name_vi": "Bốn buồng tim",
+    "summary": "Tim có bốn buồng: tâm nhĩ phải, tâm nhĩ trái, tâm thất phải và tâm thất trái. Hai tâm nhĩ nằm ở phần đáy tim, phía trên và phía sau, nhận máu về tim; hai tâm thất ở phần dưới và trước, phía mỏm tim, bơm máu ra khỏi tim.",
+    "function": "Nửa phải của tim (nhĩ phải, thất phải) tiếp nhận và bơm máu nghèo oxy lên phổi; nửa trái (nhĩ trái, thất trái) tiếp nhận và bơm máu giàu oxy đi khắp cơ thể. Vách liên nhĩ và vách liên thất ngăn không cho máu hai bên trộn lẫn.",
+    "connections": [
+      "right_atrium",
+      "left_atrium",
+      "right_ventricle",
+      "left_ventricle",
+      "interatrial_septum",
+      "interventricular_septum"
+    ],
+    "key_facts": [
+      "Tim người có 4 buồng: 2 tâm nhĩ và 2 tâm thất.",
+      "Tâm nhĩ là buồng nhận máu, tâm thất là buồng bơm máu.",
+      "Các van tim giữa các buồng giúp máu chỉ chảy theo một chiều.",
+      "Van ba lá và van hai lá ngăn giữa nhĩ và thất; van động mạch phổi và van động mạch chủ nằm ở lối ra của hai tâm thất."
+    ],
+    "keywords": [
+      "chambers",
+      "chamber",
+      "how many chambers",
+      "four chambers",
+      "buong tim",
+      "bon buong",
+      "may buong"
+    ],
+    "en": {
+      "name": "The four heart chambers",
+      "summary": "The heart has four chambers: the right atrium, the left atrium, the right ventricle and the left ventricle. The two atria lie at the base of the heart, above and behind, and receive blood returning to the heart; the two ventricles lie lower and in front, toward the apex, and pump blood out of the heart.",
+      "function": "The right half of the heart, the right atrium and right ventricle, receives oxygen-poor blood and pumps it to the lungs; the left half, the left atrium and left ventricle, receives oxygen-rich blood and pumps it around the body. The interatrial and interventricular septa stop the blood on the two sides from mixing.",
+      "key_facts": [
+        "The human heart has 4 chambers: 2 atria and 2 ventricles.",
+        "The atria are receiving chambers and the ventricles are pumping chambers.",
+        "The heart valves between the chambers make blood flow in one direction only.",
+        "The tricuspid and mitral valves separate the atria from the ventricles; the pulmonary and aortic valves sit at the outlets of the two ventricles."
+      ]
+    }
+  },
+  {
+    "id": "heart_wall_layers",
+    "name_vi": "Các lớp của thành tim",
+    "summary": "Thành tim gồm ba lớp: lớp ngoài cùng là thượng tâm mạc, tức lá tạng của màng ngoài tim, lớp giữa là cơ tim dày nhất, và lớp trong cùng là nội tâm mạc. Bên ngoài tim còn được bao bọc bởi một túi bảo vệ gọi là màng ngoài tim.",
+    "function": "Thượng tâm mạc phủ bề mặt tim và chứa các mạch vành; cơ tim co bóp để bơm máu; nội tâm mạc lót mặt trong các buồng tim và van tim, giúp máu chảy trơn tru. Màng ngoài tim giữ tim cố định và giảm ma sát khi tim đập.",
+    "connections": [
+      "heart_wall",
+      "pericardium",
+      "right_coronary_artery",
+      "left_coronary_artery"
+    ],
+    "key_facts": [
+      "Ba lớp thành tim: thượng tâm mạc (epicardium), cơ tim (myocardium), nội tâm mạc (endocardium).",
+      "Cơ tim là lớp dày nhất và là lớp thực hiện co bóp.",
+      "Màng ngoài tim (pericardium), còn gọi là ngoại tâm mạc, là túi bảo vệ bao quanh tim và gốc các mạch máu lớn.",
+      "Thượng tâm mạc chính là lá tạng của màng ngoài tim thanh mạc."
+    ],
+    "keywords": [
+      "layers",
+      "wall layers",
+      "epicardium",
+      "myocardium",
+      "endocardium",
+      "lop thanh tim",
+      "cac lop",
+      "ba lop",
+      "ngoai tam mac",
+      "noi tam mac",
+      "thuong tam mac",
+      "thượng tâm mạc",
+      "nội tâm mạc",
+      "màng ngoài tim"
+    ],
+    "en": {
+      "name": "Layers of the heart wall",
+      "summary": "The heart wall has three layers: the outermost epicardium, which is the visceral layer of the pericardium; the middle myocardium, which is the thickest; and the innermost endocardium. The heart is also enclosed in a protective sac called the pericardium.",
+      "function": "The epicardium covers the surface of the heart and contains the coronary vessels; the myocardium contracts to pump blood; the endocardium lines the inside of the heart chambers and valves so blood flows smoothly. The pericardium holds the heart in place and reduces friction as it beats.",
+      "key_facts": [
+        "The three layers of the heart wall are the epicardium, the myocardium and the endocardium.",
+        "The myocardium is the thickest layer and the one that contracts.",
+        "The pericardium is the protective sac surrounding the heart and the roots of the great vessels.",
+        "The epicardium is the visceral layer of the serous pericardium."
+      ]
+    }
+  },
+  {
+    "id": "ventricle_wall_thickness",
+    "name_vi": "Vì sao thất trái dày hơn thất phải",
+    "summary": "Thành tâm thất trái dày hơn nhiều so với tâm thất phải vì hai buồng phải tạo ra áp lực rất khác nhau.",
+    "function": "Tâm thất trái bơm máu đi khắp cơ thể với áp lực cao, nên cần lớp cơ dày và khỏe. Tâm thất phải bơm máu vào hệ mạch phổi có sức cản thấp, nên chỉ cần áp lực thấp và thành cơ mỏng hơn.",
+    "connections": [
+      "left_ventricle",
+      "right_ventricle",
+      "interventricular_septum"
+    ],
+    "key_facts": [
+      "Thành thất trái thường dày khoảng 6–11 mm, thành tự do thất phải khoảng 3–5 mm.",
+      "Áp lực tâm thu thất trái khoảng 90–140 mmHg, thất phải chỉ khoảng 15–30 mmHg.",
+      "Phần cơ của vách liên thất dày gần bằng thành thất trái và hoạt động như một phần của thất trái."
+    ],
+    "keywords": [
+      "thicker",
+      "thickness",
+      "thick",
+      "why is the left ventricle thicker",
+      "day hon",
+      "do day",
+      "thanh day"
+    ],
+    "en": {
+      "name": "Why the left ventricle is thicker than the right",
+      "summary": "The wall of the left ventricle is much thicker than that of the right ventricle because the two chambers must generate very different pressures.",
+      "function": "The left ventricle pumps blood around the whole body at high pressure, so it needs a thick, strong muscle layer. The right ventricle pumps blood into the low-resistance pulmonary circulation, so it only needs low pressure and a thinner muscular wall.",
+      "key_facts": [
+        "The left-ventricular wall is usually about 6–11 mm thick, and the right-ventricular free wall about 3–5 mm.",
+        "Left-ventricular systolic pressure is about 90–140 mmHg, while right-ventricular pressure is only about 15–30 mmHg.",
+        "The muscular part of the interventricular septum is almost as thick as the left-ventricular wall and works as part of the left ventricle."
+      ]
+    }
+  },
+  {
+    "id": "heart_size",
+    "name_vi": "Kích thước và cân nặng của tim",
+    "summary": "Tim của người trưởng thành nặng khoảng 200–425 gam, thường khoảng 250–300 gam ở nữ và 300–350 gam ở nam, và to khoảng một nắm tay hoặc lớn hơn một chút.",
+    "function": "Tim là một khối cơ rỗng hoạt động như chiếc bơm, mỗi phút bơm khoảng 5–6 lít máu đi khắp cơ thể.",
+    "connections": [
+      "pericardium",
+      "heart_wall"
+    ],
+    "key_facts": [
+      "Tim người trưởng thành nặng khoảng 200–425 gam, thường khoảng 250–300 gam ở nữ và 300–350 gam ở nam.",
+      "Tim người trưởng thành to khoảng một nắm tay hoặc lớn hơn một chút.",
+      "Tim nằm trong trung thất, giữa hai phổi, phía sau xương ức và các sụn sườn, lệch về bên trái.",
+      "Tim đập khoảng 100.000 lần mỗi ngày.",
+      "Mỗi phút tim bơm khoảng 5–6 lít máu, tức khoảng 7.000–7.500 lít mỗi ngày."
+    ],
+    "keywords": [
+      "how big",
+      "size",
+      "weigh",
+      "weight",
+      "heavy",
+      "ounce",
+      "fist",
+      "kich thuoc",
+      "can nang",
+      "nang bao nhieu",
+      "to bao nhieu",
+      "nam tay",
+      "nắm tay",
+      "gam"
+    ],
+    "en": {
+      "name": "Heart size and weight",
+      "summary": "An adult heart weighs about 200–425 g, usually about 250–300 g in women and 300–350 g in men, and is about the size of a fist or slightly larger.",
+      "function": "The heart is a hollow muscular organ that works as a pump, pumping about 5–6 litres of blood around the body every minute.",
+      "key_facts": [
+        "An adult heart weighs about 200–425 g, usually about 250–300 g in women and 300–350 g in men.",
+        "An adult heart is about the size of a fist or slightly larger.",
+        "The heart lies in the mediastinum, between the two lungs, behind the sternum and costal cartilages, shifted to the left.",
+        "The heart beats about 100,000 times a day.",
+        "The heart pumps about 5–6 litres of blood a minute, or about 7,000–7,500 litres a day."
+      ]
+    }
+  },
+  {
+    "id": "blood_circulation",
+    "name_vi": "Đường đi của máu qua tim",
+    "summary": "Máu nghèo oxy từ cơ thể đổ về tâm nhĩ phải qua tĩnh mạch chủ trên và dưới, cùng với máu của chính cơ tim qua xoang tĩnh mạch vành, rồi xuống tâm thất phải qua van ba lá, rồi được bơm qua van động mạch phổi vào thân động mạch phổi để lên phổi nhận oxy. Máu giàu oxy từ phổi trở về tâm nhĩ trái qua các tĩnh mạch phổi, xuống tâm thất trái qua van hai lá, rồi được bơm qua van động mạch chủ vào động mạch chủ để đi khắp cơ thể.",
+    "function": "Tim là một chiếc bơm kép: vòng tuần hoàn phổi (tim phải → phổi → tim trái) giúp máu nhận oxy và thải CO2; vòng tuần hoàn hệ thống (tim trái → cơ thể → tim phải) đưa oxy và dưỡng chất đến các mô. Các van tim đảm bảo máu chỉ chảy một chiều.",
+    "connections": [
+      "superior_vena_cava",
+      "inferior_vena_cava",
+      "coronary_sinus",
+      "right_atrium",
+      "tricuspid_valve",
+      "right_ventricle",
+      "pulmonary_valve",
+      "pulmonary_trunk",
+      "right_pulmonary_artery",
+      "left_pulmonary_artery",
+      "left_pulmonary_veins",
+      "right_pulmonary_veins",
+      "left_atrium",
+      "mitral_valve",
+      "left_ventricle",
+      "aortic_valve",
+      "aorta"
+    ],
+    "key_facts": [
+      "Thứ tự máu nghèo oxy: tĩnh mạch chủ → nhĩ phải → van ba lá → thất phải → van động mạch phổi → thân động mạch phổi → động mạch phổi phải và trái → mao mạch phổi.",
+      "Thứ tự máu giàu oxy: tĩnh mạch phổi → nhĩ trái → van hai lá → thất trái → van động mạch chủ → động mạch chủ → cơ thể.",
+      "Trên mô hình, dòng màu xanh là máu nghèo oxy và dòng màu đỏ là máu giàu oxy.",
+      "Áp lực trong vòng tuần hoàn phổi thấp hơn nhiều so với vòng tuần hoàn hệ thống; áp lực trung bình động mạch phổi chỉ khoảng 9–18 mmHg."
+    ],
+    "keywords": [
+      "blood flow",
+      "blood move",
+      "blood moves",
+      "blood go",
+      "blood goes",
+      "blood travel",
+      "circulation",
+      "blood direction",
+      "blood cycle",
+      "path of blood",
+      "pathway",
+      "dong mau",
+      "tuan hoan",
+      "duong di cua mau",
+      "mau chay",
+      "huong mau",
+      "chieu mau",
+      "mau di"
+    ],
+    "en": {
+      "name": "Blood flow through the heart",
+      "summary": "Oxygen-poor blood from the body returns to the right atrium through the superior and inferior venae cavae, together with blood from the heart muscle itself through the coronary sinus. It passes into the right ventricle through the tricuspid valve and is pumped through the pulmonary valve into the pulmonary trunk to pick up oxygen in the lungs. Oxygen-rich blood from the lungs returns to the left atrium through the pulmonary veins, passes into the left ventricle through the mitral valve, and is pumped through the aortic valve into the aorta to travel around the body.",
+      "function": "The heart is a double pump: the pulmonary circulation, from the right heart to the lungs to the left heart, lets blood take up oxygen and give off CO2; the systemic circulation, from the left heart to the body to the right heart, delivers oxygen and nutrients to the tissues. The heart valves make sure blood flows in one direction only.",
+      "key_facts": [
+        "The path of oxygen-poor blood: venae cavae → right atrium → tricuspid valve → right ventricle → pulmonary valve → pulmonary trunk → right and left pulmonary arteries → pulmonary capillaries.",
+        "The path of oxygen-rich blood: pulmonary veins → left atrium → mitral valve → left ventricle → aortic valve → aorta → body.",
+        "In the model, the blue stream is oxygen-poor blood and the red stream is oxygen-rich blood.",
+        "Pressure in the pulmonary circulation is much lower than in the systemic circulation; mean pulmonary arterial pressure is only about 9–18 mmHg."
+      ]
+    }
+  },
+  {
+    "id": "cardiac_cycle",
+    "name_vi": "Tim hoạt động như thế nào (chu kỳ tim)",
+    "summary": "Mỗi nhịp tim bắt đầu từ nút xoang nhĩ phát xung điện làm hai tâm nhĩ co lại, đẩy nốt phần máu còn lại xuống tâm thất, vì phần lớn máu đã tự chảy xuống từ trước khi nhĩ co. Xung điện được giữ chậm lại một chút ở nút nhĩ thất rồi lan xuống tâm thất, làm hai tâm thất co (tâm thu) để bơm máu ra phổi và cơ thể. Sau đó tim giãn ra (tâm trương) để các buồng đầy máu trở lại.",
+    "function": "Hệ dẫn truyền điện của tim giúp tâm nhĩ và tâm thất co bóp nhịp nhàng, đúng thứ tự. Tiếng tim 'tùng – tắc' là tiếng các van tim đóng lại: van nhĩ thất đóng khi thất bắt đầu co, van động mạch đóng khi thất bắt đầu giãn.",
+    "connections": [
+      "sinoatrial_node",
+      "atrioventricular_node",
+      "right_atrium",
+      "left_atrium",
+      "right_ventricle",
+      "left_ventricle",
+      "tricuspid_valve",
+      "mitral_valve",
+      "aortic_valve",
+      "pulmonary_valve"
+    ],
+    "key_facts": [
+      "Nút xoang nhĩ là máy tạo nhịp tự nhiên của tim.",
+      "Nút nhĩ thất giữ xung điện lại khoảng 0,1 giây để tâm nhĩ kịp co xong, đẩy nốt phần máu cuối cùng xuống tâm thất trước khi thất co.",
+      "Tâm thu là pha tim co bóp, tâm trương là pha tim giãn ra và nhận máu.",
+      "Nhịp tim lúc nghỉ ở người trưởng thành thường khoảng 60–100 lần mỗi phút.",
+      "Với nhịp khoảng 75 lần mỗi phút, mỗi chu kỳ tim kéo dài khoảng 0,8 giây; tâm thất co khoảng 0,3 giây và giãn khoảng 0,5 giây."
+    ],
+    "keywords": [
+      "how does the heart work",
+      "how the heart works",
+      "how does the heart beat",
+      "heartbeat",
+      "heart beat",
+      "cardiac cycle",
+      "systole",
+      "diastole",
+      "electrical",
+      "pump",
+      "chu ky tim",
+      "nhip tim",
+      "tam thu",
+      "tam truong",
+      "dan truyen",
+      "hoat dong nhu the nao",
+      "tim dap"
+    ],
+    "en": {
+      "name": "How the heart works: the cardiac cycle",
+      "summary": "Each heartbeat begins when the sinoatrial node fires an electrical impulse that makes both atria contract, pushing the remaining blood into the ventricles, since most of the blood has already flowed down on its own before the atria contract. The impulse is held back briefly at the atrioventricular node and then spreads to the ventricles, making both ventricles contract, which is systole, to pump blood to the lungs and the body. The heart then relaxes, which is diastole, so the chambers fill with blood again.",
+      "function": "The heart's electrical conduction system makes the atria and ventricles contract in rhythm and in the right order. The 'lub-dub' heart sounds are the sounds of the heart valves closing: the atrioventricular valves close as the ventricles start to contract, and the arterial valves close as the ventricles start to relax.",
+      "key_facts": [
+        "The sinoatrial node is the heart's natural pacemaker.",
+        "The atrioventricular node holds the impulse back for about 0.1 seconds so the atria can finish contracting and push the last of the blood into the ventricles before the ventricles contract.",
+        "Systole is the phase when the heart contracts; diastole is the phase when the heart relaxes and fills with blood.",
+        "The resting heart rate in adults is usually about 60–100 beats per minute.",
+        "At about 75 beats per minute, each cardiac cycle lasts about 0.8 seconds; the ventricles contract for about 0.3 seconds and relax for about 0.5 seconds."
+      ]
+    }
+  },
+  {
+    "id": "pulmonary_veins",
+    "name_vi": "Các tĩnh mạch phổi",
+    "summary": "Hệ thống tĩnh mạch đưa máu giàu oxy từ phổi trở về tâm nhĩ trái.",
+    "function": "Thu nhận máu đã trao đổi khí tại phổi và đưa máu giàu oxy về tâm nhĩ trái.",
+    "connections": [
+      "left_pulmonary_veins",
+      "right_pulmonary_veins",
+      "left_atrium"
+    ],
+    "key_facts": [
+      "Thông thường có bốn tĩnh mạch phổi: hai bên phải và hai bên trái.",
+      "Các tĩnh mạch phổi thường đổ trực tiếp vào tâm nhĩ trái.",
+      "Là những tĩnh mạch mang máu giàu oxy trong tuần hoàn của người trưởng thành.",
+      "Số lỗ đổ vào tâm nhĩ trái có thể thay đổi từ 3 đến 5; khoảng một phần tư số người có hai tĩnh mạch phổi trái hợp thành một thân chung."
+    ],
+    "keywords": [
+      "pulmonary veins",
+      "tĩnh mạch phổi"
+    ],
+    "en": {
+      "name": "Pulmonary veins",
+      "summary": "The system of veins that carries oxygen-rich blood from the lungs back to the left atrium.",
+      "function": "Collects blood that has undergone gas exchange in the lungs and returns the oxygen-rich blood to the left atrium.",
+      "key_facts": [
+        "There are normally four pulmonary veins: two on the right and two on the left.",
+        "The pulmonary veins usually drain directly into the left atrium.",
+        "They are the veins that carry oxygen-rich blood in the adult circulation.",
+        "The number of openings into the left atrium can vary from 3 to 5; in about a quarter of people the two left pulmonary veins join to form a common trunk."
+      ]
+    }
+  },
+  {
+    "id": "chordae_tendineae",
+    "name_vi": "Thừng gân",
+    "summary": "Các dải mô liên kết dạng sợi, còn gọi là dây chằng van tim, nối các lá van nhĩ thất với các cơ nhú trong tâm thất.",
+    "function": "Giữ ổn định các lá van hai lá và van ba lá trong thì tâm thất co, hạn chế tình trạng lá van bị lộn ngược về phía tâm nhĩ.",
+    "connections": [
+      "left_chordae_tendineae",
+      "right_chordae_tendineae",
+      "mitral_valve",
+      "tricuspid_valve"
+    ],
+    "key_facts": [
+      "Là cấu trúc thuộc bộ máy van nhĩ thất.",
+      "Một đầu bám vào các lá van, đầu còn lại thường bám vào cơ nhú; ở van ba lá, một số thừng gân của lá vách bám trực tiếp vào vách liên thất.",
+      "Thừng gân không phải cấu trúc giữ van động mạch chủ hoặc van động mạch phổi.",
+      "Đứt hoặc tổn thương thừng gân, ví dụ do thoái hóa hoặc viêm nội tâm mạc nhiễm khuẩn, có thể gây sa van và hở van nhĩ thất cấp."
+    ],
+    "keywords": [
+      "chordae tendineae",
+      "thừng gân",
+      "dây chằng van tim"
+    ],
+    "en": {
+      "name": "Chordae tendineae",
+      "summary": "Fibrous cords of connective tissue, also called the heart strings, that connect the atrioventricular valve leaflets to the papillary muscles in the ventricles.",
+      "function": "Keep the mitral and tricuspid valve leaflets stable during ventricular contraction, stopping the leaflets from flipping back into the atria.",
+      "key_facts": [
+        "They are part of the atrioventricular valve apparatus.",
+        "One end attaches to the valve leaflets and the other usually attaches to a papillary muscle; in the tricuspid valve, some chordae of the septal leaflet attach directly to the interventricular septum.",
+        "Chordae tendineae do not support the aortic or pulmonary valves.",
+        "Rupture or damage of the chordae tendineae, for example from degeneration or infective endocarditis, can cause valve prolapse and acute atrioventricular valve regurgitation."
+      ]
+    }
+  },
+  {
+    "id": "papillary_muscles",
+    "name_vi": "Cơ nhú",
+    "summary": "Các cấu trúc cơ hình nón nhô vào lòng tâm thất, liên kết với các lá van nhĩ thất thông qua thừng gân.",
+    "function": "Co đồng thời với cơ tâm thất để làm căng thừng gân, giúp ngăn các lá van hai lá và van ba lá lộn ngược về tâm nhĩ trong thì tâm thất co.",
+    "connections": [
+      "left_papillary_muscles",
+      "right_papillary_muscles",
+      "left_ventricle",
+      "right_ventricle"
+    ],
+    "key_facts": [
+      "Cơ nhú của tâm thất trái thường được chia thành nhóm trước bên và sau trong.",
+      "Cơ nhú của tâm thất phải thường gồm cơ nhú trước, lớn nhất, cơ nhú sau và cơ nhú vách; cơ nhú vách thường nhỏ, đôi khi khó phân biệt với thành tim.",
+      "Cơ nhú co cùng thì với tâm thất, không có chức năng chủ động đóng van.",
+      "Tổn thương cơ nhú có thể gây hở van nhĩ thất nghiêm trọng.",
+      "Tâm thất trái có 2 cơ nhú, tâm thất phải thường có 3 cơ nhú.",
+      "Cơ nhú trước bên của thất trái được cấp máu kép, còn cơ nhú sau trong thường chỉ có một nguồn máu nên dễ bị đứt hơn sau nhồi máu cơ tim."
+    ],
+    "keywords": [
+      "papillary muscles",
+      "cơ nhú"
+    ],
+    "en": {
+      "name": "Papillary muscles",
+      "summary": "Cone-shaped muscular structures projecting into the ventricular cavity, connected to the atrioventricular valve leaflets by chordae tendineae.",
+      "function": "Contract together with the ventricular muscle to tighten the chordae tendineae, helping to stop the mitral and tricuspid valve leaflets from everting into the atria during ventricular contraction.",
+      "key_facts": [
+        "The papillary muscles of the left ventricle are usually divided into anterolateral and posteromedial groups.",
+        "The papillary muscles of the right ventricle usually comprise the anterior, which is the largest, the posterior and the septal papillary muscles; the septal papillary muscle is usually small and sometimes hard to distinguish from the heart wall.",
+        "The papillary muscles contract at the same time as the ventricle and do not actively close the valve.",
+        "Damage to a papillary muscle can cause severe atrioventricular valve regurgitation.",
+        "The left ventricle has 2 papillary muscles, and the right ventricle usually has 3.",
+        "The anterolateral papillary muscle of the left ventricle has a dual blood supply, whereas the posteromedial one usually has a single supply, so it is more likely to rupture after a myocardial infarction."
+      ]
+    }
+  }
+]

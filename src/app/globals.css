@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* Editorial technical studio: paper, ink, hairlines, one anatomical red. Light only by design.
+   Colours use plain @theme so they also exist as CSS variables (the range styles below read them). */
+@theme {
+  --color-paper: #f4f4f6;
+  --color-panel: #ffffff;
+  --color-ink: #111113;
+  --color-ink-2: #3a3a40;
+  --color-muted: #6b6b73;
+  --color-line: #e3e3e8;
+  --color-line-strong: #cbcbd2;
+  --color-accent: #c8102e;
+  --color-accent-soft: #fbeef0;
+}
+
+/* inline: these resolve next/font variables set on <html>. */
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+/* Range inputs: hairline track, square ink thumb. */
+input[type="range"].hx-range {
+  appearance: none;
+  height: 18px;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"].hx-range::-webkit-slider-runnable-track {
+  height: 2px;
+  background: linear-gradient(var(--color-ink), var(--color-ink)) 0 / var(--fill, 0%) 100% no-repeat, var(--color-line-strong);
+}
+input[type="range"].hx-range::-moz-range-track {
+  height: 2px;
+  background: var(--color-line-strong);
+}
+input[type="range"].hx-range::-moz-range-progress {
+  height: 2px;
+  background: var(--color-ink);
+}
+input[type="range"].hx-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-top: -5px;
+  background: var(--color-panel);
+  border: 1.5px solid var(--color-ink);
+  border-radius: 2px;
+}
+input[type="range"].hx-range::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  background: var(--color-panel);
+  border: 1.5px solid var(--color-ink);
+  border-radius: 2px;
+}
+input[type="range"].hx-range:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

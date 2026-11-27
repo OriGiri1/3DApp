@@ -1,0 +1,1155 @@
+[
+  {
+    "id": "left_ventricle",
+    "name_vi": "Tâm thất trái",
+    "summary": "Buồng tim có thành cơ dày nhất, nằm chủ yếu ở phía trái và sau của tim, tạo nên mỏm tim và phần lớn bờ trái của tim.",
+    "function": "Nhận máu giàu oxy từ tâm nhĩ trái qua van hai lá, sau đó co bóp để đẩy máu qua van động mạch chủ vào động mạch chủ và phân phối đến toàn bộ cơ thể.",
+    "connections": [
+      "left_atrium",
+      "mitral_valve",
+      "aortic_valve",
+      "interventricular_septum",
+      "left_papillary_muscles",
+      "heart_wall",
+      "aorta",
+      "left_coronary_artery",
+      "coronary_sinus",
+      "left_bundle_branch",
+      "left_purkinje_fibers",
+      "left_chordae_tendineae"
+    ],
+    "key_facts": [
+      "Thành cơ thất trái, đo cuối thì tâm trương, thường dày khoảng 6–11 mm; ở nữ thường mỏng hơn nam một chút. Thành dày từ khoảng 12 mm trở lên thường được xem là dày thất trái.",
+      "Áp lực tâm thu trong thất trái ở người trưởng thành thường tương đương áp lực tâm thu động mạch hệ thống, khoảng 90–140 mmHg.",
+      "Thể tích nhát bóp thường khoảng 60–100 ml ở người trưởng thành lúc nghỉ.",
+      "Phân suất tống máu thất trái bình thường thường khoảng 55–70%.",
+      "Thất trái có thành cơ dày hơn thất phải vì phải tạo áp lực đủ lớn để bơm máu đi khắp cơ thể.",
+      "Bên trong thất trái có hai cơ nhú nối với lá van hai lá qua thừng gân; đường ra ngay dưới van động mạch chủ có thành nhẵn, gọi là tiền đình động mạch chủ."
+    ],
+    "en": {
+      "name": "Left ventricle",
+      "summary": "The heart chamber with the thickest muscular wall, lying mainly at the left and back of the heart; it forms the apex and most of the left border of the heart.",
+      "function": "Receives oxygen-rich blood from the left atrium through the mitral valve, then contracts to push blood through the aortic valve into the aorta for distribution to the whole body.",
+      "key_facts": [
+        "The left-ventricular wall, measured at end-diastole, is usually about 6–11 mm thick and is often slightly thinner in women than in men. A wall of about 12 mm or more is usually regarded as left ventricular hypertrophy.",
+        "In adults, systolic pressure in the left ventricle is usually about the same as systemic arterial systolic pressure, about 90–140 mmHg.",
+        "Stroke volume is usually about 60–100 ml in adults at rest.",
+        "A normal left ventricular ejection fraction is usually about 55–70%.",
+        "The left ventricle has a thicker muscular wall than the right ventricle because it must generate enough pressure to pump blood around the whole body.",
+        "Inside the left ventricle, two papillary muscles are attached to the mitral valve leaflets by chordae tendineae; the smooth-walled outflow tract just below the aortic valve is called the aortic vestibule."
+      ]
+    }
+  },
+  {
+    "id": "right_ventricle",
+    "name_vi": "Tâm thất phải",
+    "summary": "Buồng tim nằm chủ yếu ở phía trước, tạo phần lớn mặt trước của tim. Trên mặt cắt ngang, buồng thất phải có hình lưỡi liềm, chỉ ôm lấy phần trước bên phải của thất trái chứ không bao quanh toàn bộ thất trái.",
+    "function": "Nhận máu nghèo oxy từ tâm nhĩ phải qua van ba lá và bơm máu qua van động mạch phổi vào thân động mạch phổi để đưa máu đến hai phổi trao đổi khí.",
+    "connections": [
+      "right_atrium",
+      "tricuspid_valve",
+      "pulmonary_valve",
+      "pulmonary_trunk",
+      "interventricular_septum",
+      "right_papillary_muscles",
+      "heart_wall",
+      "right_coronary_artery",
+      "right_bundle_branch",
+      "right_purkinje_fibers",
+      "right_chordae_tendineae"
+    ],
+    "key_facts": [
+      "Thành tự do của tâm thất phải thường dày khoảng 3–5 mm.",
+      "Áp lực tâm thu thất phải bình thường khoảng 15–30 mmHg.",
+      "Tâm thất phải có thành cơ mỏng hơn thất trái vì chỉ cần bơm máu đến phổi với áp lực thấp hơn.",
+      "Trong thất phải có dải điều hòa, một bè cơ đi từ vách liên thất tới thành trước, chứa nhánh phải của bó His giúp dẫn xung điện nhanh tới cơ nhú trước.",
+      "Các cơ nhú và thừng gân tham gia giữ ổn định van ba lá khi tâm thất co.",
+      "Phần đường ra của thất phải, gọi là phễu hay nón động mạch, có thành nhẵn và dẫn máu lên van động mạch phổi."
+    ],
+    "en": {
+      "name": "Right ventricle",
+      "summary": "A heart chamber lying mainly at the front, forming most of the anterior surface of the heart. In cross-section the right ventricle is crescent-shaped and wraps only around the front right part of the left ventricle, not around the whole left ventricle.",
+      "function": "Receives oxygen-poor blood from the right atrium through the tricuspid valve and pumps it through the pulmonary valve into the pulmonary trunk, sending blood to both lungs for gas exchange.",
+      "key_facts": [
+        "The free wall of the right ventricle is usually about 3–5 mm thick.",
+        "Normal right-ventricular systolic pressure is about 15–30 mmHg.",
+        "The right ventricle has a thinner muscular wall than the left ventricle because it only needs to pump blood to the lungs at a lower pressure.",
+        "The right ventricle contains the moderator band, a muscular trabecula running from the interventricular septum to the anterior wall; it carries the right bundle branch, which conducts the impulse quickly to the anterior papillary muscle.",
+        "The papillary muscles and chordae tendineae help keep the tricuspid valve stable when the ventricle contracts.",
+        "The outflow part of the right ventricle, called the infundibulum or conus arteriosus, has a smooth wall and leads blood up to the pulmonary valve."
+      ]
+    }
+  },
+  {
+    "id": "left_atrium",
+    "name_vi": "Tâm nhĩ trái",
+    "summary": "Buồng tim nằm ở phía sau nhất của tim, có thành tương đối mỏng và là nơi tiếp nhận máu giàu oxy từ phổi.",
+    "function": "Nhận máu giàu oxy từ các tĩnh mạch phổi, sau đó co bóp đẩy máu xuống tâm thất trái qua van hai lá.",
+    "connections": [
+      "left_pulmonary_veins",
+      "right_pulmonary_veins",
+      "mitral_valve",
+      "left_ventricle",
+      "interatrial_septum",
+      "heart_wall",
+      "left_coronary_artery",
+      "coronary_sinus"
+    ],
+    "key_facts": [
+      "Thông thường nhận máu từ bốn tĩnh mạch phổi, gồm hai tĩnh mạch phổi phải và hai tĩnh mạch phổi trái.",
+      "Có tiểu nhĩ trái, là một cấu trúc dạng túi nằm ở mặt trước bên của tâm nhĩ trái.",
+      "Tiểu nhĩ trái là vị trí thường hình thành huyết khối ở bệnh nhân rung nhĩ.",
+      "Nằm sát thực quản, tạo điều kiện quan sát qua siêu âm tim qua thực quản.",
+      "Tâm nhĩ trái thường giãn to khi áp lực trong nhĩ tăng kéo dài, ví dụ do hẹp hoặc hở van hai lá, tăng huyết áp hay rung nhĩ.",
+      "Mặt trong tâm nhĩ trái phần lớn nhẵn; cơ lược chỉ có trong tiểu nhĩ trái."
+    ],
+    "en": {
+      "name": "Left atrium",
+      "summary": "The most posterior chamber of the heart, with a relatively thin wall; it receives oxygen-rich blood from the lungs.",
+      "function": "Receives oxygen-rich blood from the pulmonary veins, then contracts to push blood down into the left ventricle through the mitral valve.",
+      "key_facts": [
+        "It normally receives blood from four pulmonary veins, two right and two left.",
+        "It has the left atrial appendage, a pouch-like structure on the anterolateral surface of the left atrium.",
+        "The left atrial appendage is a common site of thrombus formation in patients with atrial fibrillation.",
+        "It lies right next to the oesophagus, which allows it to be viewed by transoesophageal echocardiography.",
+        "The left atrium often enlarges when atrial pressure stays high for a long time, for example in mitral stenosis or regurgitation, hypertension or atrial fibrillation.",
+        "The inner surface of the left atrium is mostly smooth; pectinate muscles are found only in the left atrial appendage."
+      ]
+    }
+  },
+  {
+    "id": "right_atrium",
+    "name_vi": "Tâm nhĩ phải",
+    "summary": "Buồng tim nằm ở bên phải, tạo nên bờ phải của tim và tiếp nhận máu tĩnh mạch nghèo oxy từ tuần hoàn hệ thống.",
+    "function": "Nhận máu từ tĩnh mạch chủ trên, tĩnh mạch chủ dưới và xoang tĩnh mạch vành, sau đó đẩy máu xuống tâm thất phải qua van ba lá.",
+    "connections": [
+      "superior_vena_cava",
+      "inferior_vena_cava",
+      "coronary_sinus",
+      "tricuspid_valve",
+      "interatrial_septum",
+      "sinoatrial_node",
+      "atrioventricular_node",
+      "heart_wall",
+      "right_ventricle",
+      "right_coronary_artery"
+    ],
+    "key_facts": [
+      "Lỗ tĩnh mạch chủ trên và lỗ tĩnh mạch chủ dưới là hai đường vào chính của máu tĩnh mạch hệ thống.",
+      "Xoang tĩnh mạch vành đổ vào tâm nhĩ phải, đưa phần lớn máu tĩnh mạch từ cơ tim trở về tim.",
+      "Nút xoang nhĩ nằm ở thành tâm nhĩ phải, gần chỗ đổ vào của tĩnh mạch chủ trên.",
+      "Nút nhĩ thất nằm ở phần dưới của vách liên nhĩ, trong vùng tam giác Koch.",
+      "Hố bầu dục trên vách liên nhĩ là di tích của lỗ bầu dục trong thời kỳ bào thai.",
+      "Mào tận cùng là một gờ cơ chia nhĩ phải thành phần phía sau có thành nhẵn, nơi các tĩnh mạch chủ đổ vào, và phần phía trước có thành sần sùi do các cơ lược."
+    ],
+    "en": {
+      "name": "Right atrium",
+      "summary": "A heart chamber on the right side that forms the right border of the heart and receives oxygen-poor venous blood from the systemic circulation.",
+      "function": "Receives blood from the superior vena cava, the inferior vena cava and the coronary sinus, then pushes it down into the right ventricle through the tricuspid valve.",
+      "key_facts": [
+        "The openings of the superior and inferior venae cavae are the two main entry points for systemic venous blood.",
+        "The coronary sinus drains into the right atrium, returning most of the venous blood from the heart muscle to the heart.",
+        "The sinoatrial node lies in the wall of the right atrium, near the entry of the superior vena cava.",
+        "The atrioventricular node lies in the lower part of the interatrial septum, within the triangle of Koch.",
+        "The fossa ovalis on the interatrial septum is the remnant of the fetal foramen ovale.",
+        "The crista terminalis is a muscular ridge that divides the right atrium into a smooth-walled posterior part, where the venae cavae enter, and a rough-walled anterior part lined with pectinate muscles."
+      ]
+    }
+  },
+  {
+    "id": "mitral_valve",
+    "name_vi": "Van hai lá",
+    "summary": "Van nhĩ thất trái nằm giữa tâm nhĩ trái và tâm thất trái, gồm hai lá van: lá trước và lá sau.",
+    "function": "Cho máu đi một chiều từ tâm nhĩ trái xuống tâm thất trái. Van đóng trong thì tâm thất trái co để ngăn máu trào ngược về tâm nhĩ trái.",
+    "connections": [
+      "left_atrium",
+      "left_ventricle",
+      "left_chordae_tendineae",
+      "left_papillary_muscles",
+      "aortic_valve"
+    ],
+    "key_facts": [
+      "Là van nhĩ thất duy nhất của tim có hai lá van.",
+      "Hai lá van được giữ bởi hệ thống thừng gân nối với các cơ nhú của tâm thất trái.",
+      "Diện tích lỗ van bình thường ở người trưởng thành thường khoảng 4–6 cm².",
+      "Tiếng tim thứ nhất chủ yếu do van hai lá và van ba lá đóng khi tâm thất bắt đầu co.",
+      "Các bệnh lý thường gặp gồm hẹp van hai lá, hở van hai lá và sa van hai lá.",
+      "Lá trước van hai lá liên tục với van động mạch chủ qua một dải mô sợi."
+    ],
+    "en": {
+      "name": "Mitral valve",
+      "summary": "The left atrioventricular valve, lying between the left atrium and the left ventricle, with two leaflets: anterior and posterior.",
+      "function": "Lets blood flow one way from the left atrium into the left ventricle. It closes when the left ventricle contracts to stop blood flowing back into the left atrium.",
+      "key_facts": [
+        "It is the only atrioventricular valve of the heart with two leaflets.",
+        "The two leaflets are held by chordae tendineae attached to the papillary muscles of the left ventricle.",
+        "The normal valve area in adults is usually about 4–6 cm².",
+        "The first heart sound is caused mainly by closure of the mitral and tricuspid valves as the ventricles begin to contract.",
+        "Common disorders include mitral stenosis, mitral regurgitation and mitral valve prolapse.",
+        "The anterior mitral leaflet is continuous with the aortic valve through a band of fibrous tissue."
+      ]
+    }
+  },
+  {
+    "id": "tricuspid_valve",
+    "name_vi": "Van ba lá",
+    "summary": "Van nhĩ thất phải nằm giữa tâm nhĩ phải và tâm thất phải, thông thường gồm ba lá van: lá trước, lá sau và lá vách.",
+    "function": "Cho máu đi một chiều từ tâm nhĩ phải xuống tâm thất phải. Van đóng trong thì tâm thất phải co để ngăn máu trào ngược về tâm nhĩ phải.",
+    "connections": [
+      "right_atrium",
+      "right_ventricle",
+      "right_chordae_tendineae",
+      "right_papillary_muscles",
+      "interventricular_septum",
+      "atrioventricular_node"
+    ],
+    "key_facts": [
+      "Thông thường có ba lá van, nhưng số lượng và hình thái lá van có thể thay đổi ở một số người.",
+      "Các lá van được giữ bởi thừng gân nối với các cơ nhú của tâm thất phải; riêng lá vách còn có thừng gân bám trực tiếp vào vách liên thất.",
+      "Van ba lá có diện tích lỗ van lớn hơn van hai lá.",
+      "Bệnh lý thường gặp nhất là hở van ba lá; hẹp van ba lá hiếm gặp, thường đi kèm bệnh van hai lá do thấp tim.",
+      "Cùng với van hai lá, van ba lá đóng tạo nên tiếng tim thứ nhất."
+    ],
+    "en": {
+      "name": "Tricuspid valve",
+      "summary": "The right atrioventricular valve, lying between the right atrium and the right ventricle, normally with three leaflets: anterior, posterior and septal.",
+      "function": "Lets blood flow one way from the right atrium into the right ventricle. It closes when the right ventricle contracts to stop blood flowing back into the right atrium.",
+      "key_facts": [
+        "It normally has three leaflets, but the number and shape of the leaflets can vary in some people.",
+        "The leaflets are held by chordae tendineae attached to the papillary muscles of the right ventricle; the septal leaflet also has chordae attached directly to the interventricular septum.",
+        "The tricuspid valve has a larger valve area than the mitral valve.",
+        "The most common disorder is tricuspid regurgitation; tricuspid stenosis is rare and usually accompanies rheumatic mitral valve disease.",
+        "Together with the mitral valve, closure of the tricuspid valve produces the first heart sound."
+      ]
+    }
+  },
+  {
+    "id": "aortic_valve",
+    "name_vi": "Van động mạch chủ",
+    "summary": "Van bán nguyệt nằm giữa tâm thất trái và động mạch chủ, thông thường gồm ba lá van hình bán nguyệt.",
+    "function": "Cho máu đi từ tâm thất trái vào động mạch chủ trong thì tâm thất co và đóng lại trong thì tâm thất giãn để ngăn máu chảy ngược về tâm thất trái.",
+    "connections": [
+      "left_ventricle",
+      "aorta",
+      "right_coronary_artery",
+      "left_coronary_artery",
+      "mitral_valve",
+      "interventricular_septum",
+      "bundle_of_his"
+    ],
+    "key_facts": [
+      "Thông thường có ba lá van: lá vành phải, lá vành trái và lá không vành.",
+      "Các lá van không được giữ bởi thừng gân và cơ nhú như van nhĩ thất.",
+      "Hai lỗ động mạch vành phải và trái xuất phát từ các xoang động mạch chủ tương ứng ngay phía trên van.",
+      "Các bệnh lý thường gặp gồm hẹp van động mạch chủ và hở van động mạch chủ.",
+      "Diện tích lỗ van bình thường ở người trưởng thành vào khoảng 3–4 cm²; hẹp nặng khi dưới 1 cm².",
+      "Van động mạch chủ và van động mạch phổi đóng tạo nên tiếng tim thứ hai."
+    ],
+    "en": {
+      "name": "Aortic valve",
+      "summary": "A semilunar valve between the left ventricle and the aorta, normally made of three half-moon-shaped cusps.",
+      "function": "Lets blood pass from the left ventricle into the aorta during ventricular contraction and closes during ventricular relaxation to stop blood flowing back into the left ventricle.",
+      "key_facts": [
+        "It normally has three cusps: the right coronary, left coronary and non-coronary cusps.",
+        "Its cusps are not held by chordae tendineae and papillary muscles like the atrioventricular valves.",
+        "The right and left coronary artery openings arise from the corresponding aortic sinuses just above the valve.",
+        "Common disorders include aortic stenosis and aortic regurgitation.",
+        "The normal valve area in adults is about 3–4 cm²; stenosis is severe when it is below 1 cm².",
+        "Closure of the aortic and pulmonary valves produces the second heart sound."
+      ]
+    }
+  },
+  {
+    "id": "pulmonary_valve",
+    "name_vi": "Van động mạch phổi",
+    "summary": "Van bán nguyệt nằm giữa tâm thất phải và thân động mạch phổi, thông thường gồm ba lá van bán nguyệt.",
+    "function": "Cho máu đi từ tâm thất phải vào thân động mạch phổi trong thì tâm thất co và đóng lại trong thì tâm thất giãn để ngăn máu trào ngược về tâm thất phải.",
+    "connections": [
+      "right_ventricle",
+      "pulmonary_trunk"
+    ],
+    "key_facts": [
+      "Thông thường có ba lá van bán nguyệt: lá trái, lá phải và lá trước.",
+      "Không có thừng gân và cơ nhú.",
+      "Van động mạch phổi và van động mạch chủ đều thuộc nhóm van bán nguyệt.",
+      "Các bệnh lý thường gặp gồm hẹp van động mạch phổi và hở van động mạch phổi.",
+      "Hẹp van động mạch phổi chủ yếu là bệnh bẩm sinh, chiếm khoảng 7–10% các bệnh tim bẩm sinh."
+    ],
+    "en": {
+      "name": "Pulmonary valve",
+      "summary": "A semilunar valve between the right ventricle and the pulmonary trunk, normally made of three semilunar cusps.",
+      "function": "Lets blood pass from the right ventricle into the pulmonary trunk during ventricular contraction and closes during ventricular relaxation to stop blood flowing back into the right ventricle.",
+      "key_facts": [
+        "It normally has three semilunar cusps: left, right and anterior.",
+        "It has no chordae tendineae or papillary muscles.",
+        "The pulmonary and aortic valves both belong to the semilunar valves.",
+        "Common disorders include pulmonary stenosis and pulmonary regurgitation.",
+        "Pulmonary stenosis is mainly congenital and accounts for about 7–10% of congenital heart disease."
+      ]
+    }
+  },
+  {
+    "id": "aorta",
+    "name_vi": "Động mạch chủ",
+    "summary": "Động mạch lớn nhất cơ thể, xuất phát từ tâm thất trái qua van động mạch chủ, gồm động mạch chủ lên, cung động mạch chủ và động mạch chủ xuống.",
+    "function": "Dẫn máu giàu oxy từ tâm thất trái đi phân phối đến các cơ quan trong cơ thể qua các động mạch của tuần hoàn hệ thống.",
+    "connections": [
+      "left_ventricle",
+      "aortic_valve",
+      "right_coronary_artery",
+      "left_coronary_artery",
+      "pulmonary_trunk",
+      "left_pulmonary_artery",
+      "right_pulmonary_artery",
+      "pericardium"
+    ],
+    "key_facts": [
+      "Gồm ba phần chính: động mạch chủ lên, cung động mạch chủ và động mạch chủ xuống.",
+      "Cung động mạch chủ thường cho ra ba nhánh chính: thân động mạch cánh tay đầu, động mạch cảnh chung trái và động mạch dưới đòn trái.",
+      "Hai động mạch vành phải và trái xuất phát từ các xoang động mạch chủ ở đoạn gốc động mạch chủ.",
+      "Đoạn động mạch chủ xuống được chia thành động mạch chủ ngực và động mạch chủ bụng.",
+      "Thành động mạch chủ có cấu trúc đàn hồi giúp chịu được áp lực máu cao từ tâm thất trái.",
+      "Cung động mạch chủ được nối với thân động mạch phổi bởi dây chằng động mạch, là di tích của ống động mạch thời bào thai."
+    ],
+    "en": {
+      "name": "Aorta",
+      "summary": "The largest artery in the body, arising from the left ventricle through the aortic valve; it consists of the ascending aorta, the aortic arch and the descending aorta.",
+      "function": "Carries oxygen-rich blood from the left ventricle for distribution to the body's organs through the arteries of the systemic circulation.",
+      "key_facts": [
+        "It has three main parts: the ascending aorta, the aortic arch and the descending aorta.",
+        "The aortic arch usually gives off three main branches: the brachiocephalic trunk, the left common carotid artery and the left subclavian artery.",
+        "The right and left coronary arteries arise from the aortic sinuses at the aortic root.",
+        "The descending aorta is divided into the thoracic aorta and the abdominal aorta.",
+        "The elastic structure of the aortic wall helps it withstand the high blood pressure from the left ventricle.",
+        "The aortic arch is connected to the pulmonary trunk by the ligamentum arteriosum, the remnant of the fetal ductus arteriosus."
+      ]
+    }
+  },
+  {
+    "id": "pulmonary_trunk",
+    "name_vi": "Thân động mạch phổi",
+    "summary": "Mạch máu lớn xuất phát từ tâm thất phải qua van động mạch phổi và chia thành động mạch phổi phải và động mạch phổi trái.",
+    "function": "Dẫn máu nghèo oxy từ tâm thất phải đến hai phổi để thải CO2 và nhận oxy.",
+    "connections": [
+      "right_ventricle",
+      "pulmonary_valve",
+      "right_pulmonary_artery",
+      "left_pulmonary_artery",
+      "aorta",
+      "left_coronary_artery",
+      "pericardium"
+    ],
+    "key_facts": [
+      "Là đoạn đầu của hệ động mạch phổi, xuất phát từ tâm thất phải.",
+      "Chia thành động mạch phổi phải và động mạch phổi trái.",
+      "Ở người trưởng thành, động mạch phổi mang máu nghèo oxy, khác với hầu hết các động mạch khác trong cơ thể.",
+      "Áp lực động mạch phổi thấp hơn đáng kể so với áp lực động mạch hệ thống.",
+      "Thân động mạch phổi ngắn và rộng, dài khoảng 5 cm, chia đôi ở dưới cung động mạch chủ, khoảng ngang mức góc ức.",
+      "Nối với động mạch chủ qua dây chằng động mạch, di tích của ống động mạch thời bào thai."
+    ],
+    "en": {
+      "name": "Pulmonary trunk",
+      "summary": "A large vessel arising from the right ventricle through the pulmonary valve that divides into the right and left pulmonary arteries.",
+      "function": "Carries oxygen-poor blood from the right ventricle to both lungs to give off CO2 and take up oxygen.",
+      "key_facts": [
+        "It is the first segment of the pulmonary arterial system, arising from the right ventricle.",
+        "It divides into the right and left pulmonary arteries.",
+        "In adults, the pulmonary arteries carry oxygen-poor blood, unlike almost all other arteries in the body.",
+        "Pulmonary arterial pressure is considerably lower than systemic arterial pressure.",
+        "The pulmonary trunk is short and wide, about 5 cm long, and divides beneath the aortic arch at about the level of the sternal angle.",
+        "It is connected to the aorta by the ligamentum arteriosum, the remnant of the fetal ductus arteriosus."
+      ]
+    }
+  },
+  {
+    "id": "right_pulmonary_artery",
+    "name_vi": "Động mạch phổi phải",
+    "summary": "Nhánh phải của thân động mạch phổi, đi từ thân động mạch phổi về phía phổi phải.",
+    "function": "Dẫn máu nghèo oxy từ thân động mạch phổi đến hệ thống mao mạch quanh các phế nang của phổi phải để trao đổi khí.",
+    "connections": [
+      "pulmonary_trunk",
+      "aorta",
+      "superior_vena_cava"
+    ],
+    "key_facts": [
+      "Thường dài hơn động mạch phổi trái.",
+      "Đi ngang sang phải, dưới cung động mạch chủ, phía sau động mạch chủ lên và tĩnh mạch chủ trên.",
+      "Tiếp tục phân nhánh thành các động mạch nhỏ hơn để cung cấp máu cho phổi phải.",
+      "Đi ngay dưới chỗ chia đôi khí quản, rồi nằm trước phế quản gốc phải khi vào rốn phổi phải."
+    ],
+    "en": {
+      "name": "Right pulmonary artery",
+      "summary": "The right branch of the pulmonary trunk, running from the pulmonary trunk toward the right lung.",
+      "function": "Carries oxygen-poor blood from the pulmonary trunk to the capillary network around the alveoli of the right lung for gas exchange.",
+      "key_facts": [
+        "It is usually longer than the left pulmonary artery.",
+        "It runs horizontally to the right, beneath the aortic arch and behind the ascending aorta and superior vena cava.",
+        "It keeps branching into smaller arteries to supply blood to the right lung.",
+        "It passes just below the tracheal bifurcation, then lies in front of the right main bronchus as it enters the hilum of the right lung."
+      ]
+    }
+  },
+  {
+    "id": "left_pulmonary_artery",
+    "name_vi": "Động mạch phổi trái",
+    "summary": "Nhánh trái của thân động mạch phổi, đi từ thân động mạch phổi về phía phổi trái.",
+    "function": "Dẫn máu nghèo oxy từ thân động mạch phổi đến hệ thống mao mạch quanh các phế nang của phổi trái để trao đổi khí.",
+    "connections": [
+      "pulmonary_trunk",
+      "aorta"
+    ],
+    "key_facts": [
+      "Thường ngắn hơn động mạch phổi phải.",
+      "Vắt qua phía trên phế quản gốc trái để đến rốn phổi trái, rồi chia thành các nhánh phân thùy.",
+      "Cùng với động mạch phổi phải tạo thành hệ thống động mạch đưa máu đến phổi.",
+      "Dây chằng động mạch, di tích của ống động mạch thời bào thai, nối gốc động mạch phổi trái với mặt dưới cung động mạch chủ."
+    ],
+    "en": {
+      "name": "Left pulmonary artery",
+      "summary": "The left branch of the pulmonary trunk, running from the pulmonary trunk toward the left lung.",
+      "function": "Carries oxygen-poor blood from the pulmonary trunk to the capillary network around the alveoli of the left lung for gas exchange.",
+      "key_facts": [
+        "It is usually shorter than the right pulmonary artery.",
+        "It arches over the left main bronchus to reach the hilum of the left lung, then divides into segmental branches.",
+        "Together with the right pulmonary artery it forms the arterial system that carries blood to the lungs.",
+        "The ligamentum arteriosum, the remnant of the fetal ductus arteriosus, connects the origin of the left pulmonary artery to the underside of the aortic arch."
+      ]
+    }
+  },
+  {
+    "id": "superior_vena_cava",
+    "name_vi": "Tĩnh mạch chủ trên",
+    "summary": "Tĩnh mạch lớn và ngắn nằm ở trung thất trên, phía trước bên phải lồng ngực, đổ vào phần trên của tâm nhĩ phải.",
+    "function": "Dẫn máu nghèo oxy từ nửa trên cơ thể, phía trên cơ hoành, gồm đầu, cổ, hai chi trên và thành ngực, về tâm nhĩ phải. Máu của chính cơ tim không đi qua đây mà chủ yếu về tâm nhĩ phải qua xoang tĩnh mạch vành.",
+    "connections": [
+      "right_atrium",
+      "right_pulmonary_artery",
+      "sinoatrial_node",
+      "pericardium",
+      "right_pulmonary_veins"
+    ],
+    "key_facts": [
+      "Được hình thành do sự hợp lưu của tĩnh mạch cánh tay đầu phải và trái.",
+      "Dài khoảng 7 cm, đường kính khoảng 2–2,5 cm; không có van ngăn cách tĩnh mạch chủ trên với tâm nhĩ phải.",
+      "Tĩnh mạch đơn đổ vào tĩnh mạch chủ trên ngay trước khi tĩnh mạch này xuyên qua màng ngoài tim sợi.",
+      "Không dẫn máu từ phần lớn vùng dưới cơ hoành."
+    ],
+    "en": {
+      "name": "Superior vena cava",
+      "summary": "A large, short vein in the superior mediastinum, at the front right of the chest, that drains into the upper part of the right atrium.",
+      "function": "Carries oxygen-poor blood from the upper half of the body above the diaphragm, including the head, neck, both upper limbs and the chest wall, to the right atrium. Blood from the heart muscle itself does not pass through it but returns to the right atrium mainly through the coronary sinus.",
+      "key_facts": [
+        "It is formed by the union of the right and left brachiocephalic veins.",
+        "It is about 7 cm long and about 2–2.5 cm in diameter; there is no valve between the superior vena cava and the right atrium.",
+        "The azygos vein drains into the superior vena cava just before it pierces the fibrous pericardium.",
+        "It does not carry blood from most of the region below the diaphragm."
+      ]
+    }
+  },
+  {
+    "id": "inferior_vena_cava",
+    "name_vi": "Tĩnh mạch chủ dưới",
+    "summary": "Tĩnh mạch lớn, thường được xem là lớn nhất cơ thể, đi lên ở bên phải cột sống và đổ vào phần dưới của tâm nhĩ phải.",
+    "function": "Dẫn máu nghèo oxy từ hai chi dưới, vùng chậu và phần lớn ổ bụng về tâm nhĩ phải.",
+    "connections": [
+      "right_atrium",
+      "pericardium"
+    ],
+    "key_facts": [
+      "Được hình thành do sự hợp lưu của hai tĩnh mạch chậu chung, thường ở mức đốt sống thắt lưng L5.",
+      "Đi qua lỗ tĩnh mạch chủ của cơ hoành ở mức đốt sống ngực T8.",
+      "Nhận máu từ các tĩnh mạch gan, đổ vào ngay dưới cơ hoành, tĩnh mạch thận, đổ vào ngang đốt sống L1, và nhiều tĩnh mạch khác.",
+      "Ở chỗ đổ vào tâm nhĩ phải chỉ còn di tích van tĩnh mạch chủ dưới; thời bào thai van này hướng máu qua lỗ bầu dục, ở người trưởng thành nó không có tác dụng ngăn trào ngược."
+    ],
+    "en": {
+      "name": "Inferior vena cava",
+      "summary": "A large vein, usually regarded as the largest in the body, that ascends on the right side of the vertebral column and drains into the lower part of the right atrium.",
+      "function": "Carries oxygen-poor blood from both lower limbs, the pelvis and most of the abdomen to the right atrium.",
+      "key_facts": [
+        "It is formed by the union of the two common iliac veins, usually at the level of the L5 lumbar vertebra.",
+        "It passes through the caval opening of the diaphragm at the level of the T8 thoracic vertebra.",
+        "It receives blood from the hepatic veins, which enter just below the diaphragm, the renal veins, which enter at the level of L1, and many other veins.",
+        "At its entry into the right atrium only a remnant of the valve of the inferior vena cava remains; in the fetus this valve directs blood through the foramen ovale, and in adults it does not prevent backflow."
+      ]
+    }
+  },
+  {
+    "id": "right_coronary_artery",
+    "name_vi": "Động mạch vành phải",
+    "summary": "Động mạch xuất phát từ xoang động mạch chủ phải, chạy trong rãnh vành và cung cấp máu cho một phần cơ tim.",
+    "function": "Cung cấp máu giàu oxy cho phần lớn tâm nhĩ phải, phần lớn tâm thất phải, và thường cấp máu cho nút xoang nhĩ và nút nhĩ thất; vùng cấp máu cụ thể thay đổi tùy kiểu ưu thế mạch vành.",
+    "connections": [
+      "aorta",
+      "heart_wall",
+      "right_atrium",
+      "right_ventricle",
+      "sinoatrial_node",
+      "atrioventricular_node",
+      "interventricular_septum",
+      "aortic_valve"
+    ],
+    "key_facts": [
+      "Xuất phát từ xoang động mạch chủ phải.",
+      "Các nhánh thường gặp gồm nhánh bờ phải và nhánh liên thất sau ở những người có ưu thế mạch vành phải.",
+      "Thường cấp máu cho nút xoang nhĩ, ở khoảng 55–70% số người, và nút nhĩ thất, ở khoảng 80–90% số người; ở những người còn lại, các nút này nhận máu từ động mạch mũ.",
+      "Tắc động mạch vành phải có thể gây thiếu máu cơ tim ở vùng do nó cấp máu.",
+      "Khoảng 70–80% người có ưu thế mạch vành phải, nghĩa là nhánh liên thất sau xuất phát từ động mạch vành phải.",
+      "Nhánh liên thất sau cấp máu cho khoảng một phần ba sau của vách liên thất."
+    ],
+    "en": {
+      "name": "Right coronary artery",
+      "summary": "An artery arising from the right aortic sinus that runs in the coronary sulcus and supplies blood to part of the heart muscle.",
+      "function": "Supplies oxygen-rich blood to most of the right atrium and most of the right ventricle, and usually to the sinoatrial node and atrioventricular node; the exact territory varies with coronary dominance.",
+      "key_facts": [
+        "It arises from the right aortic sinus.",
+        "Common branches include the right marginal branch and, in people with right coronary dominance, the posterior interventricular branch.",
+        "It usually supplies the sinoatrial node, in about 55–70% of people, and the atrioventricular node, in about 80–90% of people; in the rest, these nodes are supplied by the circumflex artery.",
+        "Occlusion of the right coronary artery can cause myocardial ischaemia in the region it supplies.",
+        "About 70–80% of people are right-dominant, meaning the posterior interventricular branch arises from the right coronary artery.",
+        "The posterior interventricular branch supplies about the posterior third of the interventricular septum."
+      ]
+    }
+  },
+  {
+    "id": "left_coronary_artery",
+    "name_vi": "Động mạch vành trái",
+    "summary": "Động mạch xuất phát từ xoang động mạch chủ trái, thường có thân chung ngắn trước khi chia thành các nhánh lớn.",
+    "function": "Cung cấp máu giàu oxy cho phần lớn tâm thất trái, một phần tâm thất phải, phần lớn vách liên thất và một phần tâm nhĩ trái.",
+    "connections": [
+      "aorta",
+      "heart_wall",
+      "left_ventricle",
+      "left_atrium",
+      "interventricular_septum",
+      "pulmonary_trunk",
+      "aortic_valve"
+    ],
+    "key_facts": [
+      "Xuất phát từ xoang động mạch chủ trái.",
+      "Thường chia thành động mạch liên thất trước và động mạch mũ.",
+      "Động mạch liên thất trước chạy trong rãnh liên thất trước và cấp máu cho khoảng hai phần ba trước vách liên thất.",
+      "Động mạch mũ chạy trong rãnh vành vòng sang bờ trái rồi ra mặt sau tim, cấp máu cho tâm nhĩ trái và thành bên, thành sau của tâm thất trái; ở người ưu thế trái, nó còn cho nhánh liên thất sau.",
+      "Cấu trúc phân nhánh có thể thay đổi giữa các cá thể.",
+      "Thân chung động mạch vành trái đi giữa thân động mạch phổi và tiểu nhĩ trái trước khi chia nhánh."
+    ],
+    "en": {
+      "name": "Left coronary artery",
+      "summary": "An artery arising from the left aortic sinus, usually with a short main stem before it divides into large branches.",
+      "function": "Supplies oxygen-rich blood to most of the left ventricle, part of the right ventricle, most of the interventricular septum and part of the left atrium.",
+      "key_facts": [
+        "It arises from the left aortic sinus.",
+        "It usually divides into the anterior interventricular artery and the circumflex artery.",
+        "The anterior interventricular artery runs in the anterior interventricular sulcus and supplies about the anterior two-thirds of the interventricular septum.",
+        "The circumflex artery runs in the coronary sulcus around the left border to the back of the heart, supplying the left atrium and the lateral and posterior walls of the left ventricle; in left-dominant people it also gives off the posterior interventricular branch.",
+        "The branching pattern can vary between individuals.",
+        "The left main coronary artery passes between the pulmonary trunk and the left atrial appendage before it divides."
+      ]
+    }
+  },
+  {
+    "id": "coronary_sinus",
+    "name_vi": "Xoang tĩnh mạch vành",
+    "summary": "Một cấu trúc tĩnh mạch lớn nằm ở mặt sau của tim, trong rãnh vành, thu nhận phần lớn máu tĩnh mạch từ cơ tim.",
+    "function": "Thu nhận máu nghèo oxy từ các tĩnh mạch tim và đổ vào tâm nhĩ phải.",
+    "connections": [
+      "right_atrium",
+      "heart_wall",
+      "left_atrium",
+      "left_ventricle",
+      "atrioventricular_node",
+      "interatrial_septum"
+    ],
+    "key_facts": [
+      "Nằm ở mặt sau của tim, trong phần sau của rãnh vành.",
+      "Nhận máu từ các tĩnh mạch tim lớn, tĩnh mạch tim giữa và tĩnh mạch tim nhỏ cùng những nhánh khác.",
+      "Đổ vào tâm nhĩ phải qua lỗ xoang tĩnh mạch vành.",
+      "Lỗ đổ vào có thể được che phủ một phần bởi van xoang tĩnh mạch vành.",
+      "Lỗ xoang tĩnh mạch vành nằm giữa lỗ tĩnh mạch chủ dưới và van ba lá, là một mốc của tam giác Koch, nơi có nút nhĩ thất.",
+      "Một số tĩnh mạch nhỏ của tim đổ trực tiếp vào tâm nhĩ phải, không qua xoang tĩnh mạch vành."
+    ],
+    "en": {
+      "name": "Coronary sinus",
+      "summary": "A large venous structure on the posterior surface of the heart, in the coronary sulcus, that collects most of the venous blood from the heart muscle.",
+      "function": "Collects oxygen-poor blood from the cardiac veins and drains it into the right atrium.",
+      "key_facts": [
+        "It lies on the posterior surface of the heart, in the posterior part of the coronary sulcus.",
+        "It receives blood from the great, middle and small cardiac veins, along with other tributaries.",
+        "It drains into the right atrium through the opening of the coronary sinus.",
+        "The opening may be partly covered by the valve of the coronary sinus.",
+        "The opening of the coronary sinus lies between the opening of the inferior vena cava and the tricuspid valve and is a landmark of the triangle of Koch, where the atrioventricular node lies.",
+        "Some small cardiac veins drain directly into the right atrium, bypassing the coronary sinus."
+      ]
+    }
+  },
+  {
+    "id": "interatrial_septum",
+    "name_vi": "Vách liên nhĩ",
+    "summary": "Vách ngăn nằm giữa tâm nhĩ phải và tâm nhĩ trái, giúp phân cách hai buồng tâm nhĩ.",
+    "function": "Ngăn cách dòng máu giữa hai tâm nhĩ sau khi sinh, góp phần duy trì sự phân chia giữa tuần hoàn phổi và tuần hoàn hệ thống.",
+    "connections": [
+      "right_atrium",
+      "left_atrium",
+      "atrioventricular_node",
+      "coronary_sinus",
+      "heart_wall"
+    ],
+    "key_facts": [
+      "Có hố bầu dục là di tích của lỗ bầu dục trong thời kỳ bào thai.",
+      "Lỗ bầu dục thường đóng về mặt chức năng sau sinh, sau đó có thể hợp nhất về mặt giải phẫu.",
+      "Nút nhĩ thất nằm ở vùng dưới của vách liên nhĩ, gần lỗ xoang tĩnh mạch vành.",
+      "Một số bất thường như thông liên nhĩ có thể gây luồng thông giữa hai tâm nhĩ.",
+      "Vách liên nhĩ mỏng hơn nhiều so với vách liên thất.",
+      "Thời bào thai, lỗ bầu dục cho máu đi thẳng từ nhĩ phải sang nhĩ trái, bỏ qua phổi chưa hoạt động."
+    ],
+    "en": {
+      "name": "Interatrial septum",
+      "summary": "The partition between the right and left atria that separates the two atrial chambers.",
+      "function": "Separates blood in the two atria after birth, helping to keep the pulmonary and systemic circulations apart.",
+      "key_facts": [
+        "It has the fossa ovalis, the remnant of the fetal foramen ovale.",
+        "The foramen ovale usually closes functionally after birth and may then fuse anatomically.",
+        "The atrioventricular node lies in the lower region of the interatrial septum, near the opening of the coronary sinus.",
+        "Some abnormalities, such as an atrial septal defect, can cause a shunt between the two atria.",
+        "The interatrial septum is much thinner than the interventricular septum.",
+        "In the fetus, the foramen ovale lets blood pass straight from the right atrium to the left atrium, bypassing the not-yet-functioning lungs."
+      ]
+    }
+  },
+  {
+    "id": "interventricular_septum",
+    "name_vi": "Vách liên thất",
+    "summary": "Vách ngăn nằm giữa tâm thất phải và tâm thất trái, gồm phần cơ lớn và phần màng nhỏ hơn.",
+    "function": "Phân cách hai tâm thất và ngăn máu giữa hai tâm thất trộn lẫn trong điều kiện bình thường.",
+    "connections": [
+      "right_ventricle",
+      "left_ventricle",
+      "heart_wall",
+      "aortic_valve",
+      "tricuspid_valve",
+      "left_coronary_artery",
+      "right_coronary_artery",
+      "right_chordae_tendineae",
+      "bundle_of_his",
+      "left_bundle_branch",
+      "right_bundle_branch"
+    ],
+    "key_facts": [
+      "Phần lớn diện tích vách liên thất là phần cơ.",
+      "Phần màng là một vùng mô xơ nhỏ ở phía trên cùng của vách, ngay dưới van động mạch chủ; lá vách của van ba lá bám ngang qua phần màng.",
+      "Nhánh phải và nhánh trái của bó dẫn truyền nhĩ thất đi trong hoặc sát vách liên thất.",
+      "Thông liên thất là một dị tật tim bẩm sinh liên quan đến khiếm khuyết ở vách này.",
+      "Vách liên thất được cấp máu bởi động mạch liên thất trước, khoảng hai phần ba trước, và nhánh liên thất sau, khoảng một phần ba sau.",
+      "Vách liên thất dày hơn nhiều so với vách liên nhĩ."
+    ],
+    "en": {
+      "name": "Interventricular septum",
+      "summary": "The partition between the right and left ventricles, made up of a large muscular part and a smaller membranous part.",
+      "function": "Separates the two ventricles and normally prevents blood in the two ventricles from mixing.",
+      "key_facts": [
+        "Most of the interventricular septum is muscular.",
+        "The membranous part is a small area of fibrous tissue at the very top of the septum, just below the aortic valve; the septal leaflet of the tricuspid valve attaches across the membranous part.",
+        "The right and left branches of the atrioventricular bundle run in or next to the interventricular septum.",
+        "A ventricular septal defect is a congenital heart defect involving a gap in this septum.",
+        "The interventricular septum is supplied by the anterior interventricular artery, about the anterior two-thirds, and the posterior interventricular branch, about the posterior third.",
+        "The interventricular septum is much thicker than the interatrial septum."
+      ]
+    }
+  },
+  {
+    "id": "heart_wall",
+    "name_vi": "Thành tim",
+    "summary": "Thành của tim bao quanh các buồng tim và gồm ba lớp chính: nội tâm mạc, cơ tim và thượng tâm mạc.",
+    "function": "Tạo nên cấu trúc của tim, bảo vệ và lót các buồng tim, đồng thời cung cấp lực co bóp để bơm máu thông qua lớp cơ tim.",
+    "connections": [
+      "left_ventricle",
+      "right_ventricle",
+      "left_atrium",
+      "right_atrium",
+      "interventricular_septum",
+      "right_coronary_artery",
+      "left_coronary_artery",
+      "pericardium",
+      "interatrial_septum",
+      "coronary_sinus",
+      "left_purkinje_fibers",
+      "right_purkinje_fibers"
+    ],
+    "key_facts": [
+      "Nội tâm mạc là lớp trong cùng, lót mặt trong các buồng tim và liên tục với lớp nội mô của mạch máu.",
+      "Cơ tim là lớp giữa và dày nhất, chứa các tế bào cơ tim có khả năng co bóp không theo ý muốn.",
+      "Thượng tâm mạc là lớp ngoài của thành tim, chính là lá tạng của màng ngoài tim thanh mạc.",
+      "Thành tâm thất trái dày hơn thành tâm thất phải do sự khác biệt về yêu cầu áp lực bơm máu.",
+      "Các tế bào cơ tim nối với nhau thông qua đĩa xen, giúp phối hợp hoạt động điện và cơ học.",
+      "Cơ tim được cấp máu chủ yếu bởi động mạch vành phải và trái, các mạch này chạy trên bề mặt tim trong lớp thượng tâm mạc."
+    ],
+    "en": {
+      "name": "Heart wall",
+      "summary": "The wall of the heart surrounds the heart chambers and has three main layers: the endocardium, the myocardium and the epicardium.",
+      "function": "Forms the structure of the heart, protects and lines the heart chambers, and provides the contractile force to pump blood through its myocardium.",
+      "key_facts": [
+        "The endocardium is the innermost layer, lining the inside of the heart chambers and continuous with the endothelium of the blood vessels.",
+        "The myocardium is the middle and thickest layer, containing cardiac muscle cells that contract involuntarily.",
+        "The epicardium is the outer layer of the heart wall and is the visceral layer of the serous pericardium.",
+        "The left-ventricular wall is thicker than the right-ventricular wall because of the different pressures each must pump against.",
+        "Cardiac muscle cells are joined by intercalated discs, which coordinate electrical and mechanical activity.",
+        "The heart muscle is supplied mainly by the right and left coronary arteries, which run over the surface of the heart within the epicardium."
+      ]
+    }
+  },
+  {
+    "id": "pericardium",
+    "name_vi": "Màng ngoài tim",
+    "summary": "Túi màng bao quanh tim và phần gốc của các mạch máu lớn, còn gọi là ngoại tâm mạc, gồm màng ngoài tim sợi và màng ngoài tim thanh mạc.",
+    "function": "Cố định tương đối vị trí của tim trong lồng ngực, bảo vệ tim, ngăn tim giãn quá mức và hạn chế ma sát trong quá trình tim co bóp.",
+    "connections": [
+      "heart_wall",
+      "aorta",
+      "pulmonary_trunk",
+      "superior_vena_cava",
+      "inferior_vena_cava",
+      "left_pulmonary_veins",
+      "right_pulmonary_veins"
+    ],
+    "key_facts": [
+      "Gồm màng ngoài tim sợi ở ngoài và màng ngoài tim thanh mạc ở trong.",
+      "Màng ngoài tim thanh mạc gồm lá thành và lá tạng.",
+      "Lá tạng của màng ngoài tim thanh mạc chính là thượng tâm mạc, lớp ngoài của thành tim.",
+      "Giữa hai lá của màng ngoài tim thanh mạc có khoang màng ngoài tim, bình thường chỉ chứa khoảng 15–50 ml dịch giúp giảm ma sát.",
+      "Tràn dịch màng ngoài tim là tình trạng tích tụ quá nhiều dịch trong khoang màng ngoài tim.",
+      "Màng ngoài tim sợi dính vào gân trung tâm cơ hoành ở dưới và hòa vào lớp ngoài của các mạch máu lớn ở trên; vì ít co giãn nên nó giúp ngăn tim giãn quá mức."
+    ],
+    "en": {
+      "name": "Pericardium",
+      "summary": "The membranous sac that surrounds the heart and the roots of the great vessels; it consists of the fibrous pericardium and the serous pericardium.",
+      "function": "Keeps the heart in a relatively fixed position in the chest, protects it, prevents it from overfilling and reduces friction as the heart beats.",
+      "key_facts": [
+        "It consists of the outer fibrous pericardium and the inner serous pericardium.",
+        "The serous pericardium has a parietal layer and a visceral layer.",
+        "The visceral layer of the serous pericardium is the epicardium, the outer layer of the heart wall.",
+        "Between the two layers of the serous pericardium is the pericardial cavity, which normally contains only about 15–50 ml of fluid to reduce friction.",
+        "Pericardial effusion is the build-up of too much fluid in the pericardial cavity.",
+        "The fibrous pericardium is attached below to the central tendon of the diaphragm and blends above with the outer layer of the great vessels; because it stretches little, it helps prevent the heart from overfilling."
+      ]
+    }
+  },
+  {
+    "id": "sinoatrial_node",
+    "name_vi": "Nút xoang nhĩ",
+    "summary": "Cấu trúc chuyên biệt của hệ thống dẫn truyền tim, nằm ở thành tâm nhĩ phải gần chỗ nối với tĩnh mạch chủ trên.",
+    "function": "Phát ra xung điện tự phát để khởi đầu mỗi chu kỳ tim và điều hòa nhịp tim bình thường.",
+    "connections": [
+      "right_atrium",
+      "superior_vena_cava",
+      "right_coronary_artery"
+    ],
+    "key_facts": [
+      "Được xem là máy tạo nhịp tự nhiên của tim trong điều kiện sinh lý bình thường.",
+      "Xung điện từ nút xoang lan truyền qua cơ tâm nhĩ và đến nút nhĩ thất.",
+      "Tần số phát xung chịu ảnh hưởng của hệ thần kinh tự chủ và các yếu tố nội tiết.",
+      "Rối loạn chức năng nút xoang có thể dẫn đến các bất thường về nhịp tim.",
+      "Ở người trưởng thành lúc nghỉ, nút xoang phát khoảng 60–100 xung mỗi phút, nhanh hơn mọi phần khác của hệ dẫn truyền nên nó quyết định nhịp tim.",
+      "Được nuôi bởi động mạch nút xoang, nhánh này tách từ động mạch vành phải ở khoảng 55–70% số người, ở số còn lại tách từ nhánh mũ của động mạch vành trái."
+    ],
+    "en": {
+      "name": "Sinoatrial node",
+      "summary": "A specialised structure of the cardiac conduction system, lying in the wall of the right atrium near its junction with the superior vena cava.",
+      "function": "Generates spontaneous electrical impulses that start each cardiac cycle and set the normal heart rhythm.",
+      "key_facts": [
+        "It is regarded as the heart's natural pacemaker under normal physiological conditions.",
+        "Impulses from the sinoatrial node spread through the atrial muscle and reach the atrioventricular node.",
+        "Its firing rate is influenced by the autonomic nervous system and by hormonal factors.",
+        "Sinus node dysfunction can lead to abnormal heart rhythms.",
+        "In adults at rest, the sinoatrial node fires about 60–100 impulses per minute, faster than any other part of the conduction system, so it sets the heart rate.",
+        "It is supplied by the sinoatrial nodal artery, which branches from the right coronary artery in about 55–70% of people and from the circumflex branch of the left coronary artery in the rest."
+      ]
+    }
+  },
+  {
+    "id": "atrioventricular_node",
+    "name_vi": "Nút nhĩ thất",
+    "summary": "Cấu trúc chuyên biệt của hệ thống dẫn truyền tim, nằm ở phần dưới vách liên nhĩ trong vùng tam giác Koch.",
+    "function": "Tiếp nhận xung điện từ tâm nhĩ và dẫn truyền xuống bó nhĩ thất, đồng thời tạo ra độ trễ sinh lý để tâm thất có thời gian nhận máu trước khi co bóp.",
+    "connections": [
+      "right_atrium",
+      "interatrial_septum",
+      "coronary_sinus",
+      "tricuspid_valve",
+      "right_coronary_artery",
+      "bundle_of_his"
+    ],
+    "key_facts": [
+      "Nằm gần lỗ xoang tĩnh mạch vành và vùng vách của van ba lá.",
+      "Giữ xung điện lại khoảng 0,1 giây trước khi cho xuống tâm thất, tạo độ trễ sinh lý giữa tâm nhĩ và tâm thất.",
+      "Xung điện sau khi qua nút nhĩ thất được truyền xuống bó nhĩ thất, còn gọi là bó His.",
+      "Nút nhĩ thất có thể đảm nhận vai trò tạo nhịp dự phòng khi nút xoang hoạt động bất thường, với tần số khoảng 40–60 nhịp mỗi phút.",
+      "Từ bó His, xung điện chia vào nhánh phải và nhánh trái trong vách liên thất rồi tỏa vào mạng Purkinje, giúp hai tâm thất co gần như cùng lúc."
+    ],
+    "en": {
+      "name": "Atrioventricular node",
+      "summary": "A specialised structure of the cardiac conduction system, lying in the lower part of the interatrial septum within the triangle of Koch.",
+      "function": "Receives electrical impulses from the atria and conducts them down to the atrioventricular bundle, while creating a physiological delay so the ventricles have time to fill before they contract.",
+      "key_facts": [
+        "It lies near the opening of the coronary sinus and the septal region of the tricuspid valve.",
+        "It holds the impulse back for about 0.1 seconds before passing it to the ventricles, creating a physiological delay between the atria and the ventricles.",
+        "After passing through the atrioventricular node, the impulse travels down the atrioventricular bundle, also called the bundle of His.",
+        "The atrioventricular node can take over as a backup pacemaker when the sinoatrial node is not working properly, at a rate of about 40–60 beats per minute.",
+        "From the bundle of His, the impulse divides into the right and left bundle branches in the interventricular septum and then spreads into the Purkinje network, so both ventricles contract almost at the same time."
+      ]
+    }
+  },
+  {
+    "id": "bundle_of_his",
+    "name_vi": "Bó His",
+    "summary": "Bó sợi dẫn truyền đặc biệt, còn gọi là bó nhĩ thất, nối tiếp nút nhĩ thất, xuyên qua khung xơ của tim rồi chạy dọc bờ trên phần cơ của vách liên thất.",
+    "function": "Là đường dẫn điện bình thường duy nhất từ tâm nhĩ xuống tâm thất: nhận xung từ nút nhĩ thất rồi chia thành nhánh phải và nhánh trái.",
+    "connections": [
+      "atrioventricular_node",
+      "interventricular_septum",
+      "left_bundle_branch",
+      "right_bundle_branch",
+      "aortic_valve"
+    ],
+    "key_facts": [
+      "Khung xơ của tim cách điện giữa tâm nhĩ và tâm thất, nên mọi xung điện bình thường phải đi qua nút nhĩ thất và bó His.",
+      "Bó His chạy sát phần màng của vách liên thất, ngay dưới vùng van động mạch chủ, nên thủ thuật thay van động mạch chủ có thể gây rối loạn dẫn truyền.",
+      "Khi tổn thương nằm ở bó His hoặc dưới bó His, block nhĩ thất thường nặng và có thể cần đặt máy tạo nhịp.",
+      "Tạo nhịp bó His là kỹ thuật đặt điện cực máy tạo nhịp trực tiếp vào bó His để hai tâm thất co sinh lý hơn."
+    ],
+    "keywords": [
+      "bundle of his",
+      "his bundle",
+      "atrioventricular bundle",
+      "bó nhĩ thất"
+    ],
+    "en": {
+      "name": "Bundle of His",
+      "summary": "A specialised conduction bundle (the atrioventricular bundle) that continues from the AV node, pierces the heart's fibrous skeleton and runs along the crest of the muscular interventricular septum.",
+      "function": "The only normal electrical pathway from the atria to the ventricles: it carries the impulse from the AV node and divides into the right and left bundle branches.",
+      "key_facts": [
+        "The fibrous skeleton insulates the atria from the ventricles, so every normal impulse must pass through the AV node and the bundle of His.",
+        "It runs next to the membranous septum just below the aortic valve, so aortic valve replacement can disturb conduction.",
+        "Heart block at or below the bundle of His is usually serious and may need a pacemaker.",
+        "His-bundle pacing places the pacemaker lead directly on the bundle for more physiological ventricular activation."
+      ]
+    }
+  },
+  {
+    "id": "left_bundle_branch",
+    "name_vi": "Nhánh trái bó His",
+    "summary": "Nhánh dẫn truyền đi xuống dưới lớp nội tâm mạc ở mặt trái của vách liên thất, rồi tỏa thành các bó nhỏ phía trước và phía sau.",
+    "function": "Đưa xung điện xuống vách liên thất và tâm thất trái, khởi đầu sự khử cực của vách từ trái sang phải.",
+    "connections": [
+      "bundle_of_his",
+      "interventricular_septum",
+      "left_ventricle",
+      "left_purkinje_fibers",
+      "left_papillary_muscles"
+    ],
+    "key_facts": [
+      "Nhánh trái thường chia thành bó trước trái và bó sau trái, hai bó này đi tới vùng hai cơ nhú của tâm thất trái.",
+      "Block nhánh trái làm tâm thất trái co muộn và lệch nhịp với tâm thất phải; trên điện tâm đồ phức bộ QRS rộng từ 120 ms trở lên.",
+      "Block nhánh trái mới xuất hiện thường gợi ý bệnh tim nền và cần được bác sĩ đánh giá."
+    ],
+    "keywords": [
+      "left bundle branch",
+      "LBBB",
+      "block nhánh trái"
+    ],
+    "en": {
+      "name": "Left bundle branch",
+      "summary": "The conduction branch that runs down beneath the endocardium on the left side of the interventricular septum and fans out into anterior and posterior fascicles.",
+      "function": "Carries the impulse to the septum and left ventricle; septal activation starts from left to right.",
+      "key_facts": [
+        "It usually divides into the left anterior and left posterior fascicles, which reach the two left-ventricular papillary muscles.",
+        "Left bundle branch block delays and desynchronises left-ventricular contraction; the ECG shows a QRS of 120 ms or more.",
+        "A new left bundle branch block often points to underlying heart disease and should be assessed."
+      ]
+    }
+  },
+  {
+    "id": "right_bundle_branch",
+    "name_vi": "Nhánh phải bó His",
+    "summary": "Nhánh dẫn truyền mảnh đi xuống dưới lớp nội tâm mạc ở mặt phải của vách liên thất, phần lớn đi qua dải điều hòa tới thành trước tâm thất phải.",
+    "function": "Đưa xung điện tới tâm thất phải, đặc biệt là vùng cơ nhú trước, để tâm thất phải co cùng lúc với tâm thất trái.",
+    "connections": [
+      "bundle_of_his",
+      "interventricular_septum",
+      "right_ventricle",
+      "right_purkinje_fibers",
+      "right_papillary_muscles"
+    ],
+    "key_facts": [
+      "Dải điều hòa (bè vách bờ) là cầu cơ nối vách liên thất với chân cơ nhú trước, chứa nhánh phải bó His.",
+      "Nhánh phải mảnh và dài hơn nhánh trái nên dễ bị tổn thương hơn.",
+      "Block nhánh phải có thể gặp ở người khỏe mạnh, nhưng cũng có thể do bệnh lý gây tăng gánh tâm thất phải."
+    ],
+    "keywords": [
+      "right bundle branch",
+      "RBBB",
+      "block nhánh phải",
+      "moderator band",
+      "dải điều hòa"
+    ],
+    "en": {
+      "name": "Right bundle branch",
+      "summary": "A thin conduction branch that runs down beneath the endocardium on the right side of the interventricular septum, much of it crossing the moderator band to the right-ventricular wall.",
+      "function": "Carries the impulse to the right ventricle, especially the anterior papillary muscle region, so both ventricles contract together.",
+      "key_facts": [
+        "The moderator band (septomarginal trabecula) bridges the septum to the base of the anterior papillary muscle and carries the right bundle branch.",
+        "It is thinner and longer than the left branch, which makes it more easily injured.",
+        "Right bundle branch block can occur in healthy people, but can also reflect right-ventricular strain."
+      ]
+    }
+  },
+  {
+    "id": "left_purkinje_fibers",
+    "name_vi": "Mạng Purkinje thất trái",
+    "summary": "Mạng sợi dẫn truyền nằm ngay dưới nội tâm mạc của tâm thất trái, tỏa ra từ nhánh trái bó His tới vách, mỏm tim và thành bên.",
+    "function": "Lan truyền xung điện thật nhanh tới toàn bộ cơ tâm thất trái để tâm thất co từ mỏm tim lên đáy tim, đẩy máu hiệu quả vào động mạch chủ.",
+    "connections": [
+      "left_bundle_branch",
+      "left_ventricle",
+      "left_papillary_muscles",
+      "heart_wall"
+    ],
+    "key_facts": [
+      "Sợi Purkinje dẫn truyền nhanh nhất tim, khoảng 2–4 m/giây, nhanh hơn nhiều so với cơ tim thường.",
+      "Tâm thất được khử cực từ lớp trong ra lớp ngoài và từ mỏm tim lên đáy tim.",
+      "Khi các tầng trên đều không phát xung, sợi Purkinje có thể tự tạo nhịp thoát chậm khoảng 20–40 nhịp mỗi phút."
+    ],
+    "keywords": [
+      "purkinje fibers",
+      "purkinje fibres",
+      "sợi purkinje"
+    ],
+    "en": {
+      "name": "Left Purkinje fibres",
+      "summary": "The subendocardial conduction network of the left ventricle, spreading from the left bundle branch over the septum, apex and lateral wall.",
+      "function": "Spreads the impulse rapidly through the whole left-ventricular muscle so it contracts from apex to base and ejects blood efficiently into the aorta.",
+      "key_facts": [
+        "Purkinje fibres conduct fastest in the heart, about 2–4 m/s, far faster than ordinary heart muscle.",
+        "The ventricles depolarise from the inner layer outward and from the apex toward the base.",
+        "If higher pacemakers fail, Purkinje fibres can produce a slow escape rhythm of about 20–40 beats per minute."
+      ]
+    }
+  },
+  {
+    "id": "right_purkinje_fibers",
+    "name_vi": "Mạng Purkinje thất phải",
+    "summary": "Mạng sợi dẫn truyền nằm ngay dưới nội tâm mạc của tâm thất phải, tỏa ra từ nhánh phải bó His tới cơ nhú và thành tự do của tâm thất phải.",
+    "function": "Lan truyền xung điện nhanh khắp tâm thất phải để tâm thất phải co gần như đồng thời với tâm thất trái và đẩy máu lên phổi.",
+    "connections": [
+      "right_bundle_branch",
+      "right_ventricle",
+      "right_papillary_muscles",
+      "heart_wall"
+    ],
+    "key_facts": [
+      "Nhờ mạng Purkinje, hai tâm thất được kích hoạt trong khoảng thời gian rất ngắn nên co gần như cùng lúc.",
+      "Phần lớn xung tới thành trước tâm thất phải đi qua dải điều hòa.",
+      "Tổn thương mạng dẫn truyền thất có thể làm phức bộ QRS trên điện tâm đồ rộng ra."
+    ],
+    "keywords": [
+      "purkinje fibers",
+      "purkinje fibres",
+      "sợi purkinje"
+    ],
+    "en": {
+      "name": "Right Purkinje fibres",
+      "summary": "The subendocardial conduction network of the right ventricle, spreading from the right bundle branch to the papillary muscles and free wall.",
+      "function": "Spreads the impulse quickly through the right ventricle so it contracts almost together with the left ventricle and pumps blood to the lungs.",
+      "key_facts": [
+        "Thanks to the Purkinje network, both ventricles are activated within a very short time and contract almost together.",
+        "Most of the impulse to the anterior right-ventricular wall crosses the moderator band.",
+        "Damage to ventricular conduction can widen the QRS complex on the ECG."
+      ]
+    }
+  },
+  {
+    "id": "left_pulmonary_veins",
+    "name_vi": "Các tĩnh mạch phổi trái",
+    "summary": "Thường gồm tĩnh mạch phổi trên trái và dưới trái, đưa máu giàu oxy từ phổi trái về mặt sau bên trái của tâm nhĩ trái.",
+    "function": "Đưa máu đã được trao đổi khí ở phổi trái trở về tim để tâm thất trái bơm đi nuôi cơ thể.",
+    "connections": [
+      "left_atrium",
+      "pericardium"
+    ],
+    "key_facts": [
+      "Khoảng một phần tư số người có hai tĩnh mạch phổi trái hợp thành một thân chung trước khi đổ vào tâm nhĩ trái.",
+      "Dải cơ tim bọc quanh đoạn gốc tĩnh mạch phổi là nơi thường phát ra ổ kích thích gây rung nhĩ.",
+      "Đốt cô lập tĩnh mạch phổi là phương pháp can thiệp phổ biến để điều trị rung nhĩ."
+    ],
+    "keywords": [
+      "left pulmonary veins",
+      "pulmonary veins",
+      "tĩnh mạch phổi"
+    ],
+    "en": {
+      "name": "Left pulmonary veins",
+      "summary": "Usually the left superior and left inferior pulmonary veins, bringing oxygen-rich blood from the left lung to the back-left of the left atrium.",
+      "function": "Return blood oxygenated in the left lung to the heart, for the left ventricle to pump to the body.",
+      "key_facts": [
+        "In about a quarter of people the two left pulmonary veins join into a common trunk before entering the left atrium.",
+        "Sleeves of heart muscle around the vein openings are a common source of the triggers that start atrial fibrillation.",
+        "Pulmonary vein isolation by catheter ablation is a common treatment for atrial fibrillation."
+      ]
+    }
+  },
+  {
+    "id": "right_pulmonary_veins",
+    "name_vi": "Các tĩnh mạch phổi phải",
+    "summary": "Thường gồm tĩnh mạch phổi trên phải và dưới phải, đi phía sau tâm nhĩ phải và tĩnh mạch chủ trên để đổ vào mặt sau bên phải của tâm nhĩ trái.",
+    "function": "Đưa máu giàu oxy từ phổi phải, gồm cả thùy giữa, trở về tâm nhĩ trái.",
+    "connections": [
+      "left_atrium",
+      "pericardium",
+      "superior_vena_cava"
+    ],
+    "key_facts": [
+      "Tĩnh mạch phổi trên phải thường dẫn máu của cả thùy trên và thùy giữa phổi phải.",
+      "Tĩnh mạch phổi trên phải nằm sát chỗ nối tĩnh mạch chủ trên với tâm nhĩ phải.",
+      "Bất thường hồi lưu tĩnh mạch phổi bán phần, thường gặp ở tĩnh mạch phổi phải, có thể đi kèm thông liên nhĩ thể xoang tĩnh mạch."
+    ],
+    "keywords": [
+      "right pulmonary veins",
+      "pulmonary veins",
+      "tĩnh mạch phổi"
+    ],
+    "en": {
+      "name": "Right pulmonary veins",
+      "summary": "Usually the right superior and right inferior pulmonary veins, passing behind the right atrium and superior vena cava to enter the back-right of the left atrium.",
+      "function": "Return oxygen-rich blood from the right lung, including the middle lobe, to the left atrium.",
+      "key_facts": [
+        "The right superior pulmonary vein usually drains both the upper and middle lobes of the right lung.",
+        "The right superior pulmonary vein lies close to where the superior vena cava joins the right atrium.",
+        "Partial anomalous pulmonary venous return, most often of a right vein, can accompany a sinus venosus atrial septal defect."
+      ]
+    }
+  },
+  {
+    "id": "left_chordae_tendineae",
+    "name_vi": "Thừng gân thất trái",
+    "summary": "Các dải mô liên kết dạng sợi nối hai lá của van hai lá với hai cơ nhú của tâm thất trái.",
+    "function": "Giữ các lá van hai lá không lộn ngược vào tâm nhĩ trái khi tâm thất trái co mạnh.",
+    "connections": [
+      "mitral_valve",
+      "left_papillary_muscles",
+      "left_ventricle"
+    ],
+    "key_facts": [
+      "Mỗi cơ nhú của tâm thất trái gửi thừng gân tới cả hai lá van hai lá, giúp hai lá khép đều.",
+      "Đứt thừng gân van hai lá có thể làm lá van bị lật, gây hở van hai lá cấp và khó thở đột ngột.",
+      "Thừng gân dài hoặc giãn là một nguyên nhân của sa van hai lá."
+    ],
+    "keywords": [
+      "left chordae tendineae",
+      "mitral chordae",
+      "thừng gân van hai lá"
+    ],
+    "en": {
+      "name": "Left chordae tendineae",
+      "summary": "Fibrous cords connecting the two leaflets of the mitral valve to the two papillary muscles of the left ventricle.",
+      "function": "Stop the mitral leaflets from flipping back into the left atrium when the left ventricle contracts forcefully.",
+      "key_facts": [
+        "Each left-ventricular papillary muscle sends chordae to both mitral leaflets, so the leaflets close evenly.",
+        "Rupture of mitral chordae can make a leaflet flail, causing acute mitral regurgitation and sudden breathlessness.",
+        "Elongated or stretched chordae are one cause of mitral valve prolapse."
+      ]
+    }
+  },
+  {
+    "id": "right_chordae_tendineae",
+    "name_vi": "Thừng gân thất phải",
+    "summary": "Các dải mô liên kết dạng sợi nối ba lá của van ba lá với các cơ nhú của tâm thất phải, một số bám thẳng vào vách liên thất.",
+    "function": "Giữ các lá van ba lá không lộn ngược vào tâm nhĩ phải khi tâm thất phải co.",
+    "connections": [
+      "tricuspid_valve",
+      "right_papillary_muscles",
+      "right_ventricle",
+      "interventricular_septum"
+    ],
+    "key_facts": [
+      "Một số thừng gân của lá vách van ba lá bám trực tiếp vào vách liên thất thay vì vào cơ nhú.",
+      "Tổn thương thừng gân van ba lá, ví dụ do chấn thương ngực hoặc dây điện cực máy tạo nhịp, có thể gây hở van ba lá."
+    ],
+    "keywords": [
+      "right chordae tendineae",
+      "tricuspid chordae",
+      "thừng gân van ba lá"
+    ],
+    "en": {
+      "name": "Right chordae tendineae",
+      "summary": "Fibrous cords connecting the three tricuspid leaflets to the right-ventricular papillary muscles; some attach directly to the interventricular septum.",
+      "function": "Stop the tricuspid leaflets from flipping back into the right atrium when the right ventricle contracts.",
+      "key_facts": [
+        "Some chordae of the septal tricuspid leaflet attach straight to the interventricular septum instead of a papillary muscle.",
+        "Damage to tricuspid chordae, for example from chest trauma or a pacemaker lead, can cause tricuspid regurgitation."
+      ]
+    }
+  },
+  {
+    "id": "left_papillary_muscles",
+    "name_vi": "Cơ nhú thất trái",
+    "summary": "Hai cột cơ nhô vào lòng tâm thất trái, gồm cơ nhú trước bên và cơ nhú sau trong, nối với van hai lá qua thừng gân.",
+    "function": "Co cùng lúc với tâm thất trái để kéo căng thừng gân, giữ van hai lá đóng kín trong thì tâm thu.",
+    "connections": [
+      "left_ventricle",
+      "left_chordae_tendineae",
+      "mitral_valve",
+      "left_bundle_branch",
+      "left_purkinje_fibers"
+    ],
+    "key_facts": [
+      "Cơ nhú trước bên được cấp máu kép từ động mạch liên thất trước và động mạch mũ.",
+      "Cơ nhú sau trong thường chỉ có một nguồn máu, thường từ động mạch vành phải, nên dễ thiếu máu và bị đứt hơn sau nhồi máu cơ tim.",
+      "Đứt cơ nhú sau nhồi máu cơ tim gây hở van hai lá cấp nặng, là cấp cứu ngoại khoa."
+    ],
+    "keywords": [
+      "left papillary muscles",
+      "anterolateral papillary",
+      "posteromedial papillary"
+    ],
+    "en": {
+      "name": "Left papillary muscles",
+      "summary": "Two muscular columns projecting into the left ventricle, the anterolateral and posteromedial papillary muscles, linked to the mitral valve by the chordae.",
+      "function": "Contract with the left ventricle to tension the chordae and keep the mitral valve sealed during systole.",
+      "key_facts": [
+        "The anterolateral papillary muscle has a dual blood supply from the left anterior descending and circumflex arteries.",
+        "The posteromedial papillary muscle usually has a single supply, often from the right coronary artery, so it is more likely to rupture after a heart attack.",
+        "Papillary muscle rupture after a heart attack causes severe acute mitral regurgitation and is a surgical emergency."
+      ]
+    }
+  },
+  {
+    "id": "right_papillary_muscles",
+    "name_vi": "Cơ nhú thất phải",
+    "summary": "Các cột cơ trong tâm thất phải, thường gồm cơ nhú trước, cơ nhú sau và cơ nhú vách, nối với van ba lá qua thừng gân.",
+    "function": "Co cùng lúc với tâm thất phải để kéo căng thừng gân, giữ van ba lá đóng kín khi tâm thất phải bơm máu lên phổi.",
+    "connections": [
+      "right_ventricle",
+      "right_chordae_tendineae",
+      "tricuspid_valve",
+      "right_bundle_branch",
+      "right_purkinje_fibers"
+    ],
+    "key_facts": [
+      "Cơ nhú trước là cơ nhú lớn nhất của tâm thất phải và nhận dải điều hòa chứa nhánh phải bó His.",
+      "Cơ nhú vách thường nhỏ, đôi khi khó phân biệt với thành tim.",
+      "Số lượng và hình dạng cơ nhú thất phải thay đổi khá nhiều giữa các người."
+    ],
+    "keywords": [
+      "right papillary muscles",
+      "anterior papillary muscle"
+    ],
+    "en": {
+      "name": "Right papillary muscles",
+      "summary": "Muscular columns in the right ventricle, usually the anterior, posterior and septal papillary muscles, linked to the tricuspid valve by the chordae.",
+      "function": "Contract with the right ventricle to tension the chordae and keep the tricuspid valve sealed while the right ventricle pumps to the lungs.",
+      "key_facts": [
+        "The anterior papillary muscle is the largest in the right ventricle and receives the moderator band carrying the right bundle branch.",
+        "The septal papillary muscle is often small and sometimes hard to tell apart from the wall.",
+        "The number and shape of right-ventricular papillary muscles vary considerably between people."
+      ]
+    }
+  }
+]

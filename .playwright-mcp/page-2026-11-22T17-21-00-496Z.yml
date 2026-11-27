@@ -1,0 +1,37 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e7]:
+      - generic [ref=e10]: Chế độ con trỏ tự do — rê chuột lên tim để xem, nhấp để chọn
+      - button "Vào góc nhìn 3D (Khóa chuột)" [ref=e11]
+    - complementary [ref=e14]:
+      - generic [ref=e15]:
+        - paragraph [ref=e16]: Bảng Khám Phá Giải Phẫu
+        - heading "Hãy ngắm vào một bộ phận" [level=2] [ref=e17]
+      - paragraph [ref=e18]: Đưa tâm ngắm vào tim để xem tên, chức năng và các bộ phận liên quan. Bạn cũng có thể đặt câu hỏi bằng tiếng Việt ở thanh bên dưới.
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Tách lớp
+          - generic [ref=e27]: 0%
+        - slider "Tách lớp" [ref=e28]: "0"
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e31]: Làm mờ lớp ngoài
+          - generic [ref=e35]: 0%
+        - slider "Làm mờ lớp ngoài" [ref=e36]: "0"
+      - generic [ref=e37]:
+        - button "X-Ray" [ref=e38]
+        - button "Ghép lại" [ref=e46]
+      - button "Dòng máu" [ref=e50]
+      - paragraph [ref=e54]:
+        - generic [ref=e55]: Phóng to
+        - generic [ref=e59]: 1.0x
+      - button "Phím tắt (H)" [ref=e60]
+    - generic [ref=e64]:
+      - button "Giữ để nói" [ref=e65]
+      - 'button "Ngôn ngữ giọng nói: Tiếng Việt (bấm để đổi sang English)" [ref=e72]': VI
+      - textbox "Câu hỏi" [ref=e73]:
+        - /placeholder: Hỏi bằng tiếng Việt hoặc English, ví dụ "How does blood move through the heart?"
+      - button "Gửi" [disabled] [ref=e74]
+    - paragraph: "WASD: Di chuyển | Esc/Chuột phải: Hiện con trỏ | Cuộn chuột: Phóng to/thu nhỏ | V: Hỏi bằng giọng nói (VI/EN) | H: Trợ giúp | Tab: Kỹ thuật"
+  - alert [ref=e78]

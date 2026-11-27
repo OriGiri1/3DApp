@@ -1,0 +1,59 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e7]:
+      - generic [ref=e10]: Chế độ con trỏ tự do — rê chuột lên tim để xem, nhấp để chọn
+      - button "Vào góc nhìn 3D (Khóa chuột)" [ref=e11]
+    - complementary [ref=e14]:
+      - generic [ref=e15]:
+        - paragraph [ref=e16]: Bảng Khám Phá Giải Phẫu
+        - heading "Hãy ngắm vào một bộ phận" [level=2] [ref=e17]
+      - paragraph [ref=e18]: Đưa tâm ngắm vào tim để xem tên, chức năng và các bộ phận liên quan. Bạn cũng có thể đặt câu hỏi ở thanh bên dưới.
+    - generic [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Tách lớp
+          - generic [ref=e27]: 0%
+        - slider "Tách lớp" [ref=e28]: "0"
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e31]: Làm mờ lớp ngoài
+          - generic [ref=e35]: 0%
+        - slider "Làm mờ lớp ngoài" [ref=e36]: "0"
+      - generic [ref=e37]:
+        - button "X-Ray X" [ref=e38]:
+          - text: X-Ray
+          - generic [ref=e46]: X
+        - button "Ghép lại R" [ref=e47]:
+          - text: Ghép lại
+          - generic [ref=e51]: R
+      - button "Dòng máu B" [ref=e52]:
+        - text: Dòng máu
+        - generic [ref=e56]: B
+      - generic [ref=e57]:
+        - button "Tắt giọng đọc M" [pressed] [ref=e59]:
+          - generic [ref=e64]: Tắt giọng đọc
+          - generic [ref=e65]: M
+        - button "Nữ (Hoài My) G" [ref=e66]:
+          - text: Nữ (Hoài My)
+          - generic [ref=e70]: G
+        - button "Nghe lại P" [disabled] [ref=e71]:
+          - text: Nghe lại
+          - generic [ref=e74]: P
+      - paragraph [ref=e75]:
+        - generic [ref=e76]: Phóng to
+        - generic [ref=e80]: 1.0x
+      - generic [ref=e81]:
+        - button "English L" [ref=e82]:
+          - text: English
+          - generic [ref=e87]: L
+        - button "Phím tắt H" [ref=e88]:
+          - text: Phím tắt
+          - generic [ref=e92]: H
+    - generic [ref=e93]:
+      - button "Giữ để nói" [ref=e94]
+      - 'button "Ngôn ngữ micro: Tiếng Việt (bấm để đổi sang English)" [ref=e101]': VI
+      - textbox "Câu hỏi" [ref=e102]:
+        - /placeholder: Hỏi bằng tiếng Việt hoặc English, ví dụ "Van hai lá nằm ở đâu?"
+      - button "Gửi" [disabled] [ref=e103]
+    - paragraph: "WASD: Di chuyển | Esc/Chuột phải: Hiện con trỏ | Cuộn: Phóng to | X: X-Ray | B: Dòng máu | R: Ghép lại | L: Ngôn ngữ | M: Giọng đọc | V: Nói | H: Trợ giúp"
+  - alert [ref=e107]

@@ -1,0 +1,40 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic:
+      - generic:
+        - heading "Khám phá tim người 3D" [level=1]
+        - paragraph: Nhấp vào cảnh để điều khiển góc nhìn
+        - list:
+          - listitem: W A S D di chuyển · Space/Shift lên/xuống
+          - listitem: Ngắm tâm vào bộ phận để chọn
+          - listitem: Enter gõ câu hỏi · giữ V để hỏi bằng giọng nói
+          - listitem: Tab bảng đo lường · Esc thả chuột
+    - complementary [ref=e7]:
+      - heading "Telemetry" [level=2] [ref=e8]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: FPS
+          - generic [ref=e12]: "0"
+        - generic [ref=e13]:
+          - generic [ref=e14]: target_id
+          - generic [ref=e15]: "null"
+        - generic [ref=e16]:
+          - generic [ref=e17]: ‖Δ explode‖
+          - generic [ref=e18]: "0.000"
+        - generic [ref=e19]:
+          - generic [ref=e20]: matched_source_id
+          - generic [ref=e21]: "null"
+        - generic [ref=e22]:
+          - generic [ref=e23]: latency (e2e)
+          - generic [ref=e24]: —
+        - generic [ref=e25]:
+          - generic [ref=e26]: latency (server)
+          - generic [ref=e27]: —
+      - generic [ref=e28]: // chưa có lệnh
+    - generic [ref=e29]:
+      - button "Giữ để nói" [ref=e30]
+      - textbox "Câu hỏi" [ref=e37]:
+        - /placeholder: Hỏi bằng tiếng Việt, ví dụ "Bộ phận này có chức năng gì?"
+      - button "Gửi" [disabled] [ref=e38]
+      - button "Bảng đo lường (Tab)" [ref=e42]
+  - alert [ref=e45]
